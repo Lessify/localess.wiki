@@ -1,5 +1,13 @@
 # Welcome to the Localess wiki!
 
+<h1 align="center">
+<br/>
+  <img width="200" src="img/logo.png" alt="Localess"/>
+  <br/>
+  Localess
+<br/>
+</h1>
+
 The **Localess** helps to store internationalization in form of key-values.
 The application is design to be deployed in **Firebase**. 
 
