@@ -48,6 +48,8 @@ Open **Firestore** tab to create a default one
 
 ## Deployment
 
+![Deployment](img/deploy.png)
+
 ### IAM rights
 Add IAM rights to Cloud Builder. Article from official site [here](https://cloud.google.com/build/docs/deploying-builds/deploy-firebase#before_you_begin).
 
