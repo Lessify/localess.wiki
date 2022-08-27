@@ -73,7 +73,7 @@ To automatically deploy the latest changes, you will need to create *Cloud Build
 - On the Create trigger page, enter the following settings:
     - Enter a name for your trigger.
     - Select the repository event : *Push to a branch*.
-    - Select the repository : https://github.com/Lessify/localess
+    - Select the repository : `https://github.com/Lessify/localess` or forked version
     - Specify the `main` branch that will start your trigger.
     - Select next for Configuration:
         - Type : *Cloud Build configuration file (YAML or JSON)*
