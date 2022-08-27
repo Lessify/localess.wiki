@@ -96,6 +96,6 @@ Errors that may appear during build :
 ## First start
 For the first time you will need to go to your project url under the path ``'/setup'`` :
 
-- <firebase-project-id>.web.app/setup
-- <firebase-project-id>.firebaseapp.com/setup
+- `<firebase-project-id>.web.app/setup`
+- `<firebase-project-id>.firebaseapp.com/setup`
 

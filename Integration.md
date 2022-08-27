@@ -2,9 +2,18 @@
 You will need to know your **Firebase project ID**, **Space ID** and host domain name.
 
 Hosting domain names:
-- <firebase-project-id>.web.app
-- <firebase-project-id>.firebaseapp.com
-- custom domain name
+- `<firebase-project-id>.web.app`
+- `<firebase-project-id>.firebaseapp.com`
+- `custom domain name`
+
+To integrate with any framework you will need only to know the locale url.
+Every framework will allow you to configure url where your dictionary is located.
+
+``
+https://<host-domain-name>/api/v1/spaces/<space-id>/translations/<locale>.json
+``
+
+
 
 ### Angular Transloco
 Detailed guid you can find on official [Transloco site](https://ngneat.github.io/transloco/docs/getting-started/installation)
@@ -30,10 +39,3 @@ export class TranslocoHttpLoader implements TranslocoLoader {
 
 ### Vue-i18n
 [Official WebSite](https://vue-i18n.intlify.dev/guide/advanced/lazy.html)
-
-### Other
-For any other libraries, you will need to find a way to have a network call to fetch JSON file with translations.
-
-``
-https://<host-domain-name>/api/v1/spaces/<space-id>/translations/<locale>.json
-``
