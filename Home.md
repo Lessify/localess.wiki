@@ -11,6 +11,9 @@
 The **Localess** helps to store internationalization in form of key-values.
 The application is design to be deployed in **Firebase**. 
 
+<img src="img/app_animation.gif" alt="Localess Video" style="border: black">
+
+
 ![System Design](img/app_animation.gif)
 
 # Supporting Localess & Lessify Project
