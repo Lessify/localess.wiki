@@ -1,4 +1,3 @@
-## Integration
 You will need to know your **Firebase project ID**, **Space ID** and host domain name.
 
 Hosting domain names:

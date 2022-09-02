@@ -1,5 +1,3 @@
-# Errors
-
 ## Deleted functions
 In case you see next error during deployment : 
 ````
