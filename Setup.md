@@ -89,7 +89,7 @@ To automatically deploy the latest changes, you will need to create *Cloud Build
         - **_LOCALESS_AUTH_PROVIDERS** - Auth providers separated by comma. Available values : GOOGLE and MICROSOFT
 - Click Create to save your build trigger.
 
-### Errors that may appear during build or deployment :
+### Errors that may appear during build or deployment
 
 #### Cloud Function API not enabled
 ````
