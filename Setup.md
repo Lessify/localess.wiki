@@ -98,7 +98,9 @@ functions: missing required API cloudfunctions.googleapis.com. Enabling now...
 Enable **Cloud Functions API** in Marketplace
 
 ### Artifact Registry API not enabled
-````artifactregistry: missing required API artifactregistry.googleapis.com. Enabling now...````
+````
+artifactregistry: missing required API artifactregistry.googleapis.com. Enabling now...
+````
 Enable **Artifact Registry** in Marketplace
 
 ### Function require manual deletion
