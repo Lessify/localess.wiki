@@ -89,9 +89,26 @@ To automatically deploy the latest changes, you will need to create *Cloud Build
         - **_LOCALESS_AUTH_PROVIDERS** - Auth providers separated by comma. Available values : GOOGLE and MICROSOFT
 - Click Create to save your build trigger.
 
-Errors that may appear during build :
-- `functions: missing required API cloudfunctions.googleapis.com. Enabling now...` - Enable **Cloud Functions API** in Marketplace
-- `artifactregistry: missing required API artifactregistry.googleapis.com. Enabling now...` - Enable **Artifact Registry** in Marketplace
+### Errors that may appear during build or deployment :
+
+#### Cloud Function API not enabled
+````
+functions: missing required API cloudfunctions.googleapis.com. Enabling now...
+````
+Enable **Cloud Functions API** in Marketplace
+
+### Artifact Registry API not enabled
+````artifactregistry: missing required API artifactregistry.googleapis.com. Enabling now...````
+Enable **Artifact Registry** in Marketplace
+
+### Function require manual deletion
+````
+Error: The following functions are found in your project but do not exist in your local source code:
+importLocaleJson(us-central1)
+````
+You can fix it from by deleting the function from one of next places :
+- Google Cloud Platform Console -> Cloud Functions
+- Firebase Console -> Functions
 
 ## First start
 For the first time you will need to go to your project url under the path ``'/setup'`` :
