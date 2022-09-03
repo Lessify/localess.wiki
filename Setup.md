@@ -108,7 +108,7 @@ Enable **Artifact Registry** in Marketplace
 Error: The following functions are found in your project but do not exist in your local source code:
 importLocaleJson(us-central1)
 ````
-You can fix it from by deleting the function from one of next places :
+You can fix it by deleting the function from one of next places :
 - Google Cloud Platform Console -> Cloud Functions
 - Firebase Console -> Functions
 
