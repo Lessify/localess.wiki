@@ -60,6 +60,11 @@ The **CloudBuild** account (@cloudbuild.gserviceaccount.com) should have next Ro
 - Firebase Admin
 - Service Account Use
 
+### Cloud API's to be enabled
+- Cloud Functions API
+- Artifact Registry API
+- Cloud Translation API
+
 ### Create Firebase Community Builder image
 You will need first to create a **Firebase Community Builder**.
 Details how to do that you can find [here](https://cloud.google.com/build/docs/deploying-builds/deploy-firebase#using_the_firebase_community_builder) on official GCP site.
@@ -95,15 +100,19 @@ To automatically deploy the latest changes, you will need to create *Cloud Build
 ````
 functions: missing required API cloudfunctions.googleapis.com. Enabling now...
 ````
-Enable **Cloud Functions API** in Marketplace
+Enable **Cloud Functions API** in Marketplace.
 
-### Artifact Registry API not enabled
+Check [Cloud API's to be enabled](#cloud-build) section.
+
+#### Artifact Registry API not enabled
 ````
 artifactregistry: missing required API artifactregistry.googleapis.com. Enabling now...
 ````
-Enable **Artifact Registry** in Marketplace
+Enable **Artifact Registry API** in Marketplace.
 
-### Function require manual deletion
+Check [Cloud API's to be enabled](#cloud-build) section.
+
+#### Function require manual deletion
 ````
 Error: The following functions are found in your project but do not exist in your local source code:
 importLocaleJson(us-central1)
@@ -111,6 +120,16 @@ importLocaleJson(us-central1)
 You can fix it by deleting the function from one of next places :
 - Google Cloud Platform Console -> Cloud Functions
 - Firebase Console -> Functions
+
+### Errors in the User Interface
+
+#### Cloud Translation API not enabled
+```
+Cloud Translation API has not been used in project {projectId} before or it is disabled
+```
+Enable **Cloud Translation API** in Marketplace.
+
+Check [Cloud API's to be enabled](#cloud-build) section.
 
 ## First start
 For the first time you will need to go to your project url under the path ``'/setup'`` :
