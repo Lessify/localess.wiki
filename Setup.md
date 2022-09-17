@@ -102,7 +102,7 @@ functions: missing required API cloudfunctions.googleapis.com. Enabling now...
 ````
 Enable **Cloud Functions API** in Marketplace.
 
-Check [Cloud API's to be enabled](#cloud-build) section.
+Check [Cloud API's to be enabled](#cloud-apis-to-be-enabled) section.
 
 #### Artifact Registry API not enabled
 ````
@@ -110,7 +110,7 @@ artifactregistry: missing required API artifactregistry.googleapis.com. Enabling
 ````
 Enable **Artifact Registry API** in Marketplace.
 
-Check [Cloud API's to be enabled](#cloud-build) section.
+Check [Cloud API's to be enabled](#cloud-apis-to-be-enabled) section.
 
 #### Function require manual deletion
 ````
@@ -129,7 +129,7 @@ Cloud Translation API has not been used in project {projectId} before or it is d
 ```
 Enable **Cloud Translation API** in Marketplace.
 
-Check [Cloud API's to be enabled](#cloud-build) section.
+Check [Cloud API's to be enabled](#cloud-apis-to-be-enabled) section.
 
 ## First start
 For the first time you will need to go to your project url under the path ``'/setup'`` :
