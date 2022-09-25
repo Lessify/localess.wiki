@@ -31,7 +31,7 @@ Here you can find comparison between other products on the market:
 | Batch actions info_outline                   | :x:                | :x:                  | :heavy_check_mark:   | :heavy_check_mark:    |
 | Translation memory                           | :x:                | :x:                  | :heavy_check_mark:   | :heavy_check_mark:    |
 | Term base                                    | :x:                | :x:                  | :heavy_check_mark:   | :heavy_check_mark:    |
-| Pre-translation                              | In Progress : #21  | :x:                  | :heavy_check_mark:   | :heavy_check_mark:    |
+| Pre-translation                              | #21                | :x:                  | :heavy_check_mark:   | :heavy_check_mark:    |
 | Changes                                      | :x:                | :x:                  | :heavy_check_mark:   | :heavy_check_mark:    |
 | **Integrations**                             |                    |                      |                      |                       |
 | API                                          | :heavy_check_mark: | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:    |
@@ -85,7 +85,33 @@ Here you can find comparison between other products on the market:
 
 [lokalise.com](https://lokalise.com)
 
-Coming Soon
+| Feature                     | Localess           | Start                | Essential            | Pro                  | Enterprise          |
+|-----------------------------|--------------------|----------------------|----------------------|----------------------|---------------------|
+| **Price**                   | base on usage      | $140 per month       | $270 per month       | $990 per month       | :question:          |
+| Seats included              | unlimited          | 10                   | 10                   | 15                   | :question:          |
+| Extra user                  | not applicable     | $14 per user / month | $27 per user / month | $66 per user / month | :question:          |
+| **Basic**                   |                    |                      |                      |                      |                     |
+| Unlimited projects          | :heavy_check_mark: | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:  |
+| Collaborative online editor | :heavy_check_mark: | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:  |
+| Automations                 | :x:                | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:  |
+| Screenshots                 | :x:                | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:  |
+| Tasks                       | :x:                | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:  |
+| Branching                   | :x:                | :x:                  | :x:                  | :heavy_check_mark:   | :heavy_check_mark:  |
+| Chained tasks               | :x:                | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:  |
+| Task locks                  | :x:                | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:  |
+| Inline machine translation  | :heavy_check_mark: | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:  |
+| Translation memory          | :x:                | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:  |
+| TM management               | :x:                | :x:                  | :x:                  | :heavy_check_mark:   | :heavy_check_mark:  |
+| Translation history         | :x:                | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:  |
+| Spelling/grammar            | :x:                | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:  |
+| Glossary                    | :x:                | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:  |
+| Shared Glossary             | :x:                | :x:                  | :x:                  | :heavy_check_mark:   | :heavy_check_mark:  |
+| Translation upvoting        | :x:                | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:  |
+| User groups                 | :x:                | :x:                  | :x:                  | :heavy_check_mark:   | :heavy_check_mark:  |
+| Web in-context editor       | :x:                | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:  |
+| Mobile SDK                  | :x:                | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:  |
+| Mobile insights             | :x:                | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:  |
+
 
 ## Crowdin
 
