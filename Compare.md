@@ -19,15 +19,15 @@ Here you can find comparison between other products on the market:
 | Source copy editing                          | :heavy_check_mark: | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark: |
 | Key tagging                                  | :heavy_check_mark: | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark: |
 | Translation ordering                         | :x:                | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark: |
-| Translation editor                           | :x:                | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark: |
-| Basic search                                 | :x:                | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark: |
-| Advanced search                              | :x:                | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark: |
+| Translation editor                           | :heavy_check_mark: | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark: |
+| Basic search                                 | :heavy_check_mark: | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark: |
+| Advanced search                              | :heavy_check_mark: | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark: |
 | Basic review workflow                        | :x:                | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark: |
 | Advanced review workflow                     | :x:                | :x:                  | :heavy_check_mark:   | :heavy_check_mark: |
 | Batch actions info_outline                   | :x:                | :x:                  | :heavy_check_mark:   | :heavy_check_mark: |
 | Translation memory                           | :x:                | :x:                  | :heavy_check_mark:   | :heavy_check_mark: |
 | Term base                                    | :x:                | :x:                  | :heavy_check_mark:   | :heavy_check_mark: |
-| Pre-translation                              | :x:                | :x:                  | :heavy_check_mark:   | :heavy_check_mark: |
+| Pre-translation                              | #21                | :x:                  | :heavy_check_mark:   | :heavy_check_mark: |
 | Changes                                      | :x:                | :x:                  | :heavy_check_mark:   | :heavy_check_mark: |
 | **Integrations**                             |                    |                      |                      |                    |
 | API                                          | :x:                | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark: |
