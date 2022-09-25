@@ -10,15 +10,11 @@ Here you can find comparison between other products on the market:
 
 ## Phrase
 
-| Feature              | Localess | Basic | Advanced | Enterprise |
-|----------------------|----------|-------|----------|------------|
-| Source copy editing  |          |       |          |            |
-| Key tagging          |          |       |          |            |
-| Translation ordering |          |       |          |            |
-
-
-:x:
-:heavy_check_mark:
+| Feature              | Localess           | Basic              | Advanced           | Enterprise         |
+|----------------------|--------------------|--------------------|--------------------|--------------------|
+| Source copy editing  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Key tagging          | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Translation ordering | :x:                | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
 ## Lokalise
 
