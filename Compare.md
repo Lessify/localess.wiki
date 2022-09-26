@@ -14,7 +14,7 @@ Here you can find comparison between other products on the market:
 
 | Feature                                      | Localess           | Basic                | Advanced             | Enterprise            |
 |----------------------------------------------|--------------------|----------------------|----------------------|-----------------------|
-| **Price**                                    | base on usage      | $24 per user / month | $36 per user / month | Custom pricing        |
+| **Price**                                    | base on usage      | $24 per user / month | $36 per user / month | :question:            |
 | **Basic**                                    |                    |                      |                      |                       |
 | Projects                                     | unlimited          | 1                    | unlimited            | unlimited             |
 | API Requests                                 | unlimited          | 100 / 5 min. / user  | 1000 / 5 min. / user | Custom API Rate Limit |
@@ -154,7 +154,67 @@ Here you can find comparison between other products on the market:
 
 [crowdin.com](https://crowdin.com)
 
-Coming Soon
+| Feature                                    | Localess           | Free                       | Pro                    | Team               | Team+                  | Business               |
+|--------------------------------------------|--------------------|----------------------------|------------------------|--------------------|------------------------|------------------------|
+| **Price**                                  | base on usage      | $0 per month               | $40 per month          | $150 per month     | $450 per month         | :question:             |
+| **The Basics**                             |                    |                            |                        |                    |                        |                        |
+| Hosted words                               | unlimited          | 60 000                     | 60 000                 | 100 000            | 500 000                | 3 500 000              |
+| Translators                                | :x:                | Public projects            | unlimited              | unlimited          | unlimited              | unlimited              |
+| Public Project                             | :x:                | unlimited                  | unlimited              | unlimited          | unlimited              | unlimited              |
+| Private Project                            | :heavy_check_mark: | 1                          | 2                      | unlimited          | unlimited              | unlimited              |
+| Managers included                          | unlimited          | 0                          | 0                      | 5                  | 5                      | 10                     |
+| **Team cooperation**                       |                    |                            |                        |                    |                        |                        |
+| Public Project                             | :x:                | :heavy_check_mark:         | :heavy_check_mark:     | :heavy_check_mark: | :heavy_check_mark:     | :heavy_check_mark:     |
+| Invite own translators                     | :heavy_check_mark: | Public projects            | :heavy_check_mark:     | :heavy_check_mark: | :heavy_check_mark:     | :heavy_check_mark:     |
+| Moderated project joining                  | :x:                | :x:                        | :heavy_check_mark:     | :heavy_check_mark: | :heavy_check_mark:     | :heavy_check_mark:     |
+| Basic reports                              | :x:                | :x:                        | :heavy_check_mark:     | :heavy_check_mark: | :heavy_check_mark:     | :heavy_check_mark:     |
+| Advanced reports                           | :x:                | :x:                        | :x:                    | :heavy_check_mark: | :heavy_check_mark:     | :heavy_check_mark:     |
+| Permissions granularity                    | Roles Only         | :x:                        | :x:                    | :x:                | :x:                    | :heavy_check_mark:     |
+| **Translator's efficiency**                |                    |                            |                        |                    |                        |                        |
+| QA                                         | :x:                | :heavy_check_mark:         | :heavy_check_mark:     | :heavy_check_mark: | :heavy_check_mark:     | :heavy_check_mark:     |
+| Screenshots                                | :x:                | :heavy_check_mark:         | :heavy_check_mark:     | :heavy_check_mark: | :heavy_check_mark:     | :heavy_check_mark:     |
+| Glossary                                   | :x:                | :heavy_check_mark:         | :heavy_check_mark:     | :heavy_check_mark: | :heavy_check_mark:     | :heavy_check_mark:     |
+| Crowdsourcing                              | :x:                | :heavy_check_mark:         | :heavy_check_mark:     | :heavy_check_mark: | :heavy_check_mark:     | :heavy_check_mark:     |
+| Auto-Glossary                              | :x:                | :heavy_check_mark:         | :heavy_check_mark:     | :heavy_check_mark: | :heavy_check_mark:     | :heavy_check_mark:     |
+| Translation Memory                         | :x:                | :heavy_check_mark:         | :heavy_check_mark:     | :heavy_check_mark: | :heavy_check_mark:     | :heavy_check_mark:     |
+| In-Context Visual Editor                   | :x:                | :x:                        | :x:                    | :heavy_check_mark: | :heavy_check_mark:     | :heavy_check_mark:     |
+| Custom QA checks                           | :x:                | :x:                        | :x:                    | :x:                | :heavy_check_mark:     | :heavy_check_mark:     |
+| Source text review                         | :x:                | :x:                        | :x:                    | :x:                | :heavy_check_mark:     | :heavy_check_mark:     |
+| **Security and management**                |                    |                            |                        |                    |                        |                        |
+| Security log                               | :x:                | :heavy_check_mark:         | :heavy_check_mark:     | :heavy_check_mark: | :heavy_check_mark:     | :heavy_check_mark:     |
+| Custom domain name                         | :x:                | :x:                        | :x:                    | :heavy_check_mark: | :heavy_check_mark:     | :heavy_check_mark:     |
+| Two-factor authentication                  | :x:                | :x:                        | :x:                    | :x:                | :heavy_check_mark:     | :heavy_check_mark:     |
+| G Suite OAuth                              | :heavy_check_mark: | :x:                        | :x:                    | :x:                | :heavy_check_mark:     | :heavy_check_mark:     |
+| Invoice billing                            | On Firebase        | :x:                        | :x:                    | :x:                | :heavy_check_mark:     | :heavy_check_mark:     |
+| IP allowlist                               | :x:                | :x:                        | :x:                    | :x:                | :x:                    | :heavy_check_mark:     |
+| Single sign-on (SAML SSO)                  | :heavy_check_mark: | :x:                        | :x:                    | :x:                | :x:                    | :heavy_check_mark:     |
+| Custom authorization methods               | :heavy_check_mark: | :x:                        | :x:                    | :x:                | :x:                    | :heavy_check_mark:     |
+| High volume pricing                        | :x:                | :x:                        | :x:                    | :x:                | :x:                    | :heavy_check_mark:     |
+| **Workflow automation**                    |                    |                            |                        |                    |                        |                        |
+| Workflows                                  | :x:                | :x:                        | :x:                    | Basic              | Advanced               | Advanced               |
+| Organization                               | :x:                | :x:                        | :x:                    | :x:                | :heavy_check_mark:     | :heavy_check_mark:     |
+| Project group                              | :x:                | :x:                        | :x:                    | :x:                | :heavy_check_mark:     | :heavy_check_mark:     |
+| Teams                                      | :x:                | :x:                        | :x:                    | :x:                | :x:                    | :heavy_check_mark:     |
+| **Integrations**                           |                    |                            |                        |                    |                        |                        |
+| Number of integrations                     | :x:                | 1                          | 2                      | 3                  | unlimited              | unlimited              |
+| GitHub, GitLab and Bitbucket               | :x:                | :x:                        | :x:                    | :x:                | :heavy_check_mark:     | :heavy_check_mark:     |
+| API methods                                | Consume only       | Crowdin API                | Crowdin API            | Crowdin API        | Crowdin Enterprise API | Crowdin Enterprise API |
+| CLI                                        | :x:                | :heavy_check_mark:         | :heavy_check_mark:     | :heavy_check_mark: | :heavy_check_mark:     | :heavy_check_mark:     |
+| Android/iOS SDK                            | :x:                | :x:                        | :heavy_check_mark:     | :heavy_check_mark: | :heavy_check_mark:     | :heavy_check_mark:     |
+| Branch                                     | :x:                | 1                          | 2                      | unlimited          | unlimited              | unlimited              |
+| Webhooks                                   | :x:                | :x:                        | :x:                    | :heavy_check_mark: | :heavy_check_mark:     | :heavy_check_mark:     |
+| File formats                               | 1                  | 3                          | 5                      | 15                 | unlimited              | unlimited              |
+| Custom file formats                        | :x:                | :x:                        | :x:                    | 1                  | :heavy_check_mark:     | :heavy_check_mark:     |
+| **Support**                                |                    |                            |                        |                    |                        |                        |
+| Support                                    | :x:                | Knowledge Base / Community | Knowledge Base / Email | Email / Chat       | Email / Chat           | Email / Chat           |
+| Premium support                            | :x:                | :x:                        | $300/month             | $300/month         | $300/month             | :heavy_check_mark:     |
+| Custom development                         | :x:                | :x:                        | Paid add-on            | Paid add-on        | Paid add-on            | Paid add-on            |
+| Custom SLA                                 | :x:                | :x:                        | :x:                    | :x:                | :x:                    | :heavy_check_mark:     |
+| Custom agreements                          | :x:                | :x:                        | :x:                    | :x:                | :x:                    | :heavy_check_mark:     |
+| **Addons**                                 |                    |                            |                        |                    |                        |                        |
+| Additional quota for over-the-air delivery | :x:                | :x:                        | :heavy_check_mark:     | :heavy_check_mark: | :heavy_check_mark:     | :heavy_check_mark:     |
+| Additional hosted words                    | unlimited          | :x:                        | :heavy_check_mark:     | :heavy_check_mark: | :heavy_check_mark:     | :heavy_check_mark:     |
+| Additional managers                        | unlimited          | :x:                        | :x:                    | :heavy_check_mark: | :heavy_check_mark:     | :heavy_check_mark:     |
 
 ## MemSource
 
