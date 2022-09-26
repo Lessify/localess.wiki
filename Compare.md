@@ -30,7 +30,7 @@ Here you can find comparison between other products on the market:
 | Batch actions info_outline                   | :x:                | :x:                  | :heavy_check_mark:   | :heavy_check_mark:    |
 | Translation memory                           | :x:                | :x:                  | :heavy_check_mark:   | :heavy_check_mark:    |
 | Term base                                    | :x:                | :x:                  | :heavy_check_mark:   | :heavy_check_mark:    |
-| Pre-translation                              | #21                | :x:                  | :heavy_check_mark:   | :heavy_check_mark:    |
+| Pre-translation                              | :heavy_check_mark: | :x:                  | :heavy_check_mark:   | :heavy_check_mark:    |
 | Changes                                      | :x:                | :x:                  | :heavy_check_mark:   | :heavy_check_mark:    |
 | **Integrations**                             |                    |                      |                      |                       |
 | API                                          | :heavy_check_mark: | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:    |
