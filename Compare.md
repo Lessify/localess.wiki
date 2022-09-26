@@ -5,7 +5,6 @@ Here you can find comparison between other products on the market:
 - [crowdin.com](#crowdin)
 - [memsource.com](#memsource)
 - [smartcat.com](#smartcat)
-- [modernmt.com](#modernmt)
 - [i18next.com](#i18next)
 
 ## Phrase
@@ -80,7 +79,6 @@ Here you can find comparison between other products on the market:
 | Project-based user roles                     | :x:                | :x:                  | :x:                  | :heavy_check_mark:    |
 | User role configuration                      | :x:                | :x:                  | :x:                  | :heavy_check_mark:    |
 
-
 ## Lokalise
 
 [lokalise.com](https://lokalise.com)
@@ -148,7 +146,6 @@ Here you can find comparison between other products on the market:
 | MAU                         | unlimited          | 50K                  | 200K                 | 1M                   | Custom                  |
 | Hosted keys                 | unlimited          | 5000                 | 10000                | 30000                | Custom                  |
 | Automations                 | :x:                | 25                   | 50                   | 100                  | Custom (starts at 150)  |
-
 
 ## Crowdin
 
@@ -220,22 +217,128 @@ Here you can find comparison between other products on the market:
 
 [memsource.com](https://memsource.com)
 
-Coming Soon
+| Feature                                | Localess           | Team Start           | Team                  | Ultimate              | Enterprise           |
+|----------------------------------------|--------------------|----------------------|-----------------------|-----------------------|----------------------|
+| **Price**                              | base on usage      | $29 per user / month | $210 per user / month | $369 per user / month | :question:           |
+| Linguist accounts per user             | unlimited          | 2                    | 10                    | Max. 10               | :question:           |
+| **Project management**                 |                    |                      |                       |                       |                      |
+| Project Dashboard                      | :x:                | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| Project Template                       | :x:                | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| TM Priority Order                      | :x:                | :x:                  | :x:                   | :heavy_check_mark:    | :heavy_check_mark:   |
+| Memsource Mobile                       | :x:                | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| Shared Project                         | :x:                | :x:                  | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| Workflows                              | :x:                | :x:                  | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| LQA                                    | :x:                | :x:                  | :x:                   | :heavy_check_mark:    | :heavy_check_mark:   |
+| **Automation**                         |                    |                      |                       |                       |                      |
+| Automation Widget                      | :x:                | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| Automated Project Creation             | :x:                | :x:                  | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| Continuous Job & Project               | :x:                | :x:                  | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| COTI Project Creation                  | :x:                | :x:                  | :x:                   | :heavy_check_mark:    | :heavy_check_mark:   |
+| **CAT features**                       |                    |                      |                       |                       |                      |
+| Translation Memory                     | :x:                | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| Term Base                              | :x:                | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| Quality Assurance                      | :x:                | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| Desktop Editor                         | :x:                | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| Browser Editor                         | :heavy_check_mark: | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| Mobile Editor                          | :x:                | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| In-context Preview                     | :x:                | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| Comments                               | :x:                | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| **User management**                    |                    |                      |                       |                       |                      |
+| Linguist users                         | :heavy_check_mark: | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| Guest users                            | :heavy_check_mark: | :x:                  | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| Automated User Activation              | :x:                | :x:                  | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| Submitter users                        | :x:                | :x:                  | :x:                   | :heavy_check_mark:    | :heavy_check_mark:   |
+| SSO                                    | :heavy_check_mark: | :x:                  | :x:                   | :heavy_check_mark:    | :heavy_check_mark:   |
+| **Integrations and connectors**        |                    |                      |                       |                       |                      |
+| Online storage for personal use        | :x:                | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| Online storage for business use        | :x:                | :x:                  | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| Version control systems                | :x:                | :x:                  | :x:                   | :heavy_check_mark:    | :heavy_check_mark:   |
+| UI design tools                        | :x:                | :x:                  | :x:                   | Extra fee             | Extra fee            |
+| Open-source content management systems | :x:                | :x:                  | :x:                   | Extra fee             | Extra fee            |
+| Enterprise content management systems  | :x:                | :x:                  | :x:                   | :x:                   | Extra fee            |
+| **Memsource Translate**                |                    |                      |                       |                       |                      |
+| Manually Managed Engines               | :x:                | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| MT Autoselect                          | :x:                | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| Fully Managed Engines                  | :x:                | Included in Add-on   | Included in Add-on    | Included in Add-on    | Included in Add-on   |
+| Unlimited MT for Post-editing          | :x:                | Included in Add-on   | Included in Add-on    | Included in Add-on    | Included in Add-on   |
+| MT Profiles                            | :x:                | :x:                  | 3 Profiles in Add-on  | Included in Add-on    | Included in Add-on   |
+| MT Glossaries                          | :x:                | :x:                  | 10 Profiles in Add-on | Included in Add-on    | Included in Add-on   |
+| MT Quality Estimation                  | :x:                | Included in Add-on   | Included in Add-on    | Included in Add-on    | Included in Add-on   |
+| Customizable MT Engines                | :x:                | :x:                  | Included in Add-on    | Included in Add-on    | Included in Add-on   |
+| MT Data Cleaning                       | :x:                | :x:                  | :x:                   | :x:                   | Included in Add-on   |
+| **Reporting**                          |                    |                      |                       |                       |                      |
+| Analytics Dashboard                    | :x:                | :x:                  | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| Reports                                | :x:                | :x:                  | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| **Financials**                         |                    |                      |                       |                       |                      |
+| Price Lists                            | :x:                | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| Quotes                                 | :x:                | :x:                  | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| **Security**                           |                    |                      |                       |                       |                      |
+| Two-factor authentication              | :x:                | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| Restrict access by IP addresses        | :x:                | :x:                  | :x:                   | :heavy_check_mark:    | :heavy_check_mark:   |
+| **White-labeling**                     |                    |                      |                       |                       |                      |
+| Custom Logo                            | :x:                | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| Custom Cloud URL                       | :heavy_check_mark: | :x:                  | :x:                   | :heavy_check_mark:    | :heavy_check_mark:   |
+| Custom Email Address                   | :heavy_check_mark: | :x:                  | :x:                   | :heavy_check_mark:    | :heavy_check_mark:   |
+| **Onboarding and consulting**          |                    |                      |                       |                       |                      |
+| Basic success services                 | :x:                | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| Dedicated Customer Success Manager     | :x:                | :x:                  | :x:                   | Standard Success Plan | :heavy_check_mark:   |
+| Regular business reviews               | :x:                | :x:                  | :x:                   | Standard Success Plan | :heavy_check_mark:   |
+| Shared Slack channel                   | :x:                | :x:                  | :x:                   | :x:                   | Premium Success Plan |
+| Additional consultancy                 | :x:                | :x:                  | :x:                   | :x:                   | Premium Success Plan |
+| Custom script development              | :x:                | :x:                  | :x:                   | :x:                   | Premium Success Plan |
 
-## SmartCat
+## Smartcat
 
 [smartcat.com](https://smartcat.com)
 
-Coming Soon
-
-## ModernMt
-
-[modernmt.com](https://modernmt.com)
-
-Coming Soon
+| Feature                                                   | Localess             | Forever Free       | Starter            | Unite              | Enterprise         |
+|-----------------------------------------------------------|----------------------|--------------------|--------------------|--------------------|--------------------|
+| **Price**                                                 | base on usage        | $0 per month       | $99 per month      | $669 per month     | :question:         |
+| Words included                                            | 500K char. per month | 0                  | 360K per year      | 1200K per year     | :question:         |
+| Additional                                                | $20 per 1M char.     | 1K / $4.90         | 1K / $3.90         | 1K / $2.50         | :question:         |
+| **Core**                                                  |                      |                    |                    |                    |                    |
+| Users                                                     | unlimited            | unlimited          | unlimited          | unlimited          | unlimited          |
+| Languages                                                 | unlimited            | unlimited          | unlimited          | unlimited          | unlimited          |
+| Projects                                                  | unlimited            | unlimited          | unlimited          | unlimited          | unlimited          |
+| Marketplace                                               | :x:                  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Collaborative workflows                                   | :x:                  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| **Unite**                                                 |                      |                    |                    |                    |                    |
+| Priority customer support                                 | :x:                  | :x:                | :x:                | :heavy_check_mark: | :heavy_check_mark: |
+| Customer success onboarding session                       | :x:                  | :x:                | :x:                | :heavy_check_mark: | :heavy_check_mark: |
+| **Enterprise**                                            |                      |                    |                    |                    |                    |
+| Tailored account management support                       | :x:                  | :x:                | :x:                | :x:                | :heavy_check_mark: |
+| Dedicated contract with data processing agreement and SLA | :x:                  | :x:                | :x:                | :x:                | :heavy_check_mark: |
+| Business Intelligence reports                             | :x:                  | :x:                | :x:                | :x:                | :heavy_check_mark: |
+| SAML-based SSO                                            | :x:                  | :x:                | :x:                | :x:                | :heavy_check_mark: |
 
 ## i18next
 
-[i18next.com](https://i18next.com)
+[i18next.com](https://www.i18next.com/)
 
-Coming Soon
+| Feature                   | Localess                                  | Pays-as-you-go                    |
+|---------------------------|-------------------------------------------|-----------------------------------|
+| **Price**                 | base on usage                             | $5 per month                      |
+| Words included            | 500K char. per month                      | 0                                 |
+| Additional                | $20 per 1M char.                          | 1K / $4.90                        |
+| **Costs**                 |                                           |                                   |
+| Storage                   | 1 GiB Free. Then $0.18 per GiB / month    | $0.004 - $0.0005 per word / month |
+| Read                      | 50K / day Free. Then $0.06 per 100K / day | :question:                        |
+| Writes                    | 20K / day Free. Then $0.18 per 100K / day | $0.02 - $0.003 per word / month   |
+| Delete                    | 20K / day Free. Then $0.02 per 100K / day | $0.02 - $0.003 per word / month   |
+| **Core**                  |                                           |                                   |
+| Users                     | unlimited                                 | unlimited                         |
+| Languages                 | unlimited                                 | unlimited                         |
+| Projects                  | unlimited                                 | unlimited                         |
+| Publish CDN               | :heavy_check_mark:                        | :heavy_check_mark:                |
+| Online Translation Editor | :heavy_check_mark:                        | :heavy_check_mark:                |
+| Smart Translation Memory  | :x:                                       | :heavy_check_mark:                |
+| Statistics                | :x:                                       | :heavy_check_mark:                |
+| Versioning                | :x:                                       | :heavy_check_mark:                |
+| History                   | :x:                                       | :heavy_check_mark:                |
+| Review Workflow           | :x:                                       | :heavy_check_mark:                |
+| CLI                       | :x:                                       | :heavy_check_mark:                |
+| Webhook                   | :x:                                       | :heavy_check_mark:                |
+| Tags                      | :heavy_check_mark:                        | :heavy_check_mark:                |
+| **Support**               |                                           |                                   |
+| Support                   | :x:                                       | Email                             |
+
