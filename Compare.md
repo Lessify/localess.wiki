@@ -297,26 +297,26 @@ Keep in mind that different platforms try to achieve different requirements, and
 
 [smartcat.com](https://smartcat.com)
 
-| Feature                                                   | Localess                      | Forever Free       | Starter            | Unite              | Enterprise         |
-|-----------------------------------------------------------|-------------------------------|--------------------|--------------------|--------------------|--------------------|
-| **Price**                                                 | base on usage                 | $0 per month       | $99 per month      | $669 per month     | :question:         |
-| **Translation**                                           |                               |                    |                    |                    |                    |
-| Words included                                            | 500K char. per month          | 0                  | 360K per year      | 1200K per year     | :question:         |
-| Additional                                                | $20 per 1M char.              | 1K / $4.90         | 1K / $3.90         | 1K / $2.50         | :question:         |
-| **Core**                                                  |                               |                    |                    |                    |                    |
-| Users                                                     | unlimited                     | unlimited          | unlimited          | unlimited          | unlimited          |
-| Languages                                                 | unlimited                     | unlimited          | unlimited          | unlimited          | unlimited          |
-| Projects                                                  | unlimited                     | unlimited          | unlimited          | unlimited          | unlimited          |
-| Marketplace                                               | :x:                           | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| Collaborative workflows                                   | :x:                           | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| **Unite**                                                 |                               |                    |                    |                    |                    |
-| Priority customer support                                 | **[via Sponsor Program][1]**  | :x:                | :x:                | :heavy_check_mark: | :heavy_check_mark: |
-| Customer success onboarding session                       | **[via Sponsor Program][1]**  | :x:                | :x:                | :heavy_check_mark: | :heavy_check_mark: |
-| **Enterprise**                                            |                               |                    |                    |                    |                    |
-| Tailored account management support                       | **[via Sponsor Program][1]**  | :x:                | :x:                | :x:                | :heavy_check_mark: |
-| Dedicated contract with data processing agreement and SLA | **[via Sponsor Program][1]**  | :x:                | :x:                | :x:                | :heavy_check_mark: |
-| Business Intelligence reports                             | :x:                           | :x:                | :x:                | :x:                | :heavy_check_mark: |
-| SAML-based SSO                                            | :x:                           | :x:                | :x:                | :x:                | :heavy_check_mark: |
+| Feature                                                   | Localess                     | Forever Free       | Starter            | Unite              | Enterprise         |
+|-----------------------------------------------------------|------------------------------|--------------------|--------------------|--------------------|--------------------|
+| **Price**                                                 | base on usage                | $0 per month       | $99 per month      | $669 per month     | :question:         |
+| **Translation**                                           |                              |                    |                    |                    |                    |
+| Words included                                            | 500K char. per month         | 0                  | 360K per year      | 1200K per year     | :question:         |
+| Additional                                                | $20 per 1M char.             | 1K / $4.90         | 1K / $3.90         | 1K / $2.50         | :question:         |
+| **Core**                                                  |                              |                    |                    |                    |                    |
+| Users                                                     | unlimited                    | unlimited          | unlimited          | unlimited          | unlimited          |
+| Languages                                                 | unlimited                    | unlimited          | unlimited          | unlimited          | unlimited          |
+| Projects                                                  | unlimited                    | unlimited          | unlimited          | unlimited          | unlimited          |
+| Marketplace                                               | :x:                          | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Collaborative workflows                                   | :x:                          | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| **Unite**                                                 |                              |                    |                    |                    |                    |
+| Priority customer support                                 | **[via Sponsor Program][1]** | :x:                | :x:                | :heavy_check_mark: | :heavy_check_mark: |
+| Customer success onboarding session                       | **[via Sponsor Program][1]** | :x:                | :x:                | :heavy_check_mark: | :heavy_check_mark: |
+| **Enterprise**                                            |                              |                    |                    |                    |                    |
+| Tailored account management support                       | **[via Sponsor Program][1]** | :x:                | :x:                | :x:                | :heavy_check_mark: |
+| Dedicated contract with data processing agreement and SLA | [via Sponsor Program][1]     | :x:                | :x:                | :x:                | :heavy_check_mark: |
+| Business Intelligence reports                             | :x:                          | :x:                | :x:                | :x:                | :heavy_check_mark: |
+| SAML-based SSO                                            | :x:                          | :x:                | :x:                | :x:                | :heavy_check_mark: |
 
 ## i18next
 
