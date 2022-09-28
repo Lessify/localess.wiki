@@ -106,7 +106,7 @@ Keep in mind that different platforms try to achieve different requirements, and
 | Inline machine translation  | :heavy_check_mark:       | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:      |
 | Translation memory          | :x:                      | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:      |
 | TM management               | :x:                      | :x:                  | :x:                  | :heavy_check_mark:   | :heavy_check_mark:      |
-| Translation history         | #23                      | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:      |
+| Translation history         | [#23][issue-23]          | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:      |
 | Spelling/grammar            | :x:                      | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:      |
 | Glossary                    | :x:                      | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:      |
 | Shared Glossary             | :x:                      | :x:                  | :x:                  | :heavy_check_mark:   | :heavy_check_mark:      |
@@ -339,7 +339,7 @@ Keep in mind that different platforms try to achieve different requirements, and
 | Smart Translation Memory  | :x:                                       | :heavy_check_mark:                |
 | Statistics                | :x:                                       | :heavy_check_mark:                |
 | Versioning                | :x:                                       | :heavy_check_mark:                |
-| History                   | #23                                       | :heavy_check_mark:                |
+| History                   | [#23][issue-23]                           | :heavy_check_mark:                |
 | Review Workflow           | :x:                                       | :heavy_check_mark:                |
 | CLI                       | :x:                                       | :heavy_check_mark:                |
 | Webhook                   | :x:                                       | :heavy_check_mark:                |
