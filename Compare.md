@@ -300,6 +300,7 @@ Keep in mind that different platforms try to achieve different requirements, and
 | Feature                                                   | Localess             | Forever Free       | Starter            | Unite              | Enterprise         |
 |-----------------------------------------------------------|----------------------|--------------------|--------------------|--------------------|--------------------|
 | **Price**                                                 | base on usage        | $0 per month       | $99 per month      | $669 per month     | :question:         |
+| **Translation**                                           |                      |                    |                    |                    |                    |
 | Words included                                            | 500K char. per month | 0                  | 360K per year      | 1200K per year     | :question:         |
 | Additional                                                | $20 per 1M char.     | 1K / $4.90         | 1K / $3.90         | 1K / $2.50         | :question:         |
 | **Core**                                                  |                      |                    |                    |                    |                    |
@@ -324,8 +325,6 @@ Keep in mind that different platforms try to achieve different requirements, and
 | Feature                   | Localess                                  | Pays-as-you-go                    |
 |---------------------------|-------------------------------------------|-----------------------------------|
 | **Price**                 | base on usage                             | $5 per month                      |
-| Words included            | 500K char. per month                      | 0                                 |
-| Additional                | $20 per 1M char.                          | 1K / $4.90                        |
 | **Costs**                 |                                           |                                   |
 | Storage                   | 1 GiB Free. Then $0.18 per GiB / month    | $0.004 - $0.0005 per word / month |
 | Read                      | 50K / day Free. Then $0.06 per 100K / day | :question:                        |
