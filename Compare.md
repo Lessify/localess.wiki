@@ -345,5 +345,8 @@ Keep in mind that different platforms try to achieve different requirements, and
 | Webhook                   | :x:                                       | :heavy_check_mark:                |
 | Tags                      | :heavy_check_mark:                        | :heavy_check_mark:                |
 | **Support**               |                                           |                                   |
-| Support                   | **via Sponsor Program**                   | Email                             |
+| Support                   | **[via Sponsor Program][1]**              | Email                             |
 
+
+## References
+[1]: <https://github.com/sponsors/Lessify> "Sponsor Lessify"
