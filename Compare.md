@@ -37,7 +37,7 @@ Keep in mind that different platforms try to achieve different requirements, and
 | Translation memory                           | :x:                          | :x:                  | :heavy_check_mark:   | :heavy_check_mark:    |
 | Term base                                    | :x:                          | :x:                  | :heavy_check_mark:   | :heavy_check_mark:    |
 | Pre-translation                              | :heavy_check_mark:           | :x:                  | :heavy_check_mark:   | :heavy_check_mark:    |
-| Changes                                      | #23                          | :x:                  | :heavy_check_mark:   | :heavy_check_mark:    |
+| Changes                                      | [#23][issue-23]              | :x:                  | :heavy_check_mark:   | :heavy_check_mark:    |
 | **Integrations**                             |                              |                      |                      |                       |
 | API                                          | :heavy_check_mark:           | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:    |
 | Advanced API                                 | :x:                          | :x:                  | :heavy_check_mark:   | :heavy_check_mark:    |
@@ -349,3 +349,5 @@ Keep in mind that different platforms try to achieve different requirements, and
 
 
 [1]: <https://github.com/sponsors/Lessify> "Sponsor Lessify"
+
+[issue-23]: <https://github.com/Lessify/localess/issues/23>
