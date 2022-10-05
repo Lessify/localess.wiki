@@ -246,7 +246,7 @@ Keep in mind that different platforms try to achieve different requirements, and
 | 5 users                                | ~$5                      | 29 * 5 = $145        | 210 * 5 = $1050       | 369 * 5 = $1845       | :question:           |
 | 10 users                               | ~$7                      | 29 * 10 = $290       | 210 * 10 = $2100      | 369 * 10 = $3690      | :question:           |
 | 50 users                               | ~$10                     | 29 * 50 = $1450      | 210 * 50 = $10500     | 369 * 50 = $18450     | :question:           |
-| 100 users                              | ~$15                     | 29 * 100 = $2900     | 210 * 100 = $2100     | 369 * 100 = $36900    | :question:           |
+| 100 users                              | ~$15                     | 29 * 100 = $2900     | 210 * 100 = $21000    | 369 * 100 = $36900    | :question:           |
 | **Project management**                 |                          |                      |                       |                       |                      |
 | Project Dashboard                      | :x:                      | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
 | Project Template                       | :x:                      | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
