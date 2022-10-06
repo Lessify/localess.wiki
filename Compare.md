@@ -25,10 +25,10 @@ Keep in mind that different platforms try to achieve different requirements, and
 | API Requests                                 | unlimited                | 100 / 5 min. / user  | 1000 / 5 min. / user | Custom API Rate Limit |
 | Users                                        | unlimited                | Max. 5 user seats    | Min. 5 user seats    | Min. 10 user seats    |
 | **Costs**                                    |                          |                      |                      |                       |
-| 5 users                                      | ~$5                      | 24 * 5 = $120        | :x:                  | :x:                   |
-| 10 users                                     | ~$7                      | :x:                  | 36 * 10 = $360       | :question:            |
-| 50 users                                     | ~$10                     | :x:                  | 36 * 50 = $1800      | :question:            |
-| 100 users                                    | ~$15                     | :x:                  | 36 * 100 = $3600     | :question:            |
+| 5 users                                      | ~$5                      | $120                 | :x:                  | :x:                   |
+| 10 users                                     | ~$7                      | :x:                  | $360                 | :question:            |
+| 50 users                                     | ~$10                     | :x:                  | $1800                | :question:            |
+| 100 users                                    | ~$15                     | :x:                  | $3600                | :question:            |
 | **CAT features**                             |                          |                      |                      |                       |
 | Source copy editing                          | :heavy_check_mark:       | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:    |
 | Key tagging                                  | :heavy_check_mark:       | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:    |
@@ -94,74 +94,74 @@ Keep in mind that different platforms try to achieve different requirements, and
 
 [lokalise.com](https://lokalise.com)
 
-| Feature                     | Localess                 | Start                   | Essential               | Pro                     | Enterprise             |
-|-----------------------------|--------------------------|-------------------------|-------------------------|-------------------------|------------------------|
-| **Price**                   | base on usage            | $140 per month          | $270 per month          | $990 per month          | :question:             |
-| Seats included              | unlimited                | 10                      | 10                      | 15                      | :question:             |
-| Extra user                  | not applicable           | $14 per user / month    | $27 per user / month    | $66 per user / month    | :question:             |
-| **Costs**                   |                          |                         |                         |                         |                        |
-| 5 users                     | ~$5                      | $140                    | $270                    | $990                    | :question:             |
-| 10 users                    | ~$7                      | $140                    | $270                    | $990                    | :question:             |
-| 50 users                    | ~$10                     | 140 + (40 * 14) = $700  | 270 + (40 * 27) = $1350 | 990 + (35 * 66) = $3300 | :question:             |
-| 100 users                   | ~$15                     | 140 + (90 * 14) = $1400 | 270 + (90 * 27) = $2700 | 990 + (85 * 66) = $6600 | :question:             |
-| **Basic**                   |                          |                         |                         |                         |                        |
-| Unlimited projects          | :heavy_check_mark:       | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| Collaborative online editor | :heavy_check_mark:       | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| Automations                 | :x:                      | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| Screenshots                 | :x:                      | :x:                     | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| Tasks                       | :x:                      | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| Branching                   | :x:                      | :x:                     | :x:                     | :heavy_check_mark:      | :heavy_check_mark:     |
-| Chained tasks               | :x:                      | :x:                     | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| Task locks                  | :x:                      | :x:                     | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| Inline machine translation  | :heavy_check_mark:       | :x:                     | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| Translation memory          | :x:                      | :x:                     | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| TM management               | :x:                      | :x:                     | :x:                     | :heavy_check_mark:      | :heavy_check_mark:     |
-| Translation history         | [#23][issue-23]          | :x:                     | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| Spelling/grammar            | :x:                      | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| Glossary                    | :x:                      | :x:                     | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| Shared Glossary             | :x:                      | :x:                     | :x:                     | :heavy_check_mark:      | :heavy_check_mark:     |
-| Translation upvoting        | :x:                      | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| User groups                 | :x:                      | :x:                     | :x:                     | :heavy_check_mark:      | :heavy_check_mark:     |
-| Web in-context editor       | :x:                      | :x:                     | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| Mobile SDK                  | :x:                      | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| Mobile insights             | :x:                      | :x:                     | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| API/CLI                     | :x:                      | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| Language auto-fill          | :x:                      | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| Project activity            | :x:                      | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| Translators' stats          | :x:                      | :x:                     | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| Auto snapshots              | :x:                      | :x:                     | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| Paged documents             | :x:                      | :x:                     | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| Custom statuses             | :x:                      | :x:                     | :x:                     | :heavy_check_mark:      | :heavy_check_mark:     |
-| Audit logs                  | :x:                      | :x:                     | :x:                     | Add-on                  | :heavy_check_mark:     |
-| Vendor rate profiles        | :x:                      | :x:                     | :x:                     | Add-on                  | :heavy_check_mark:     |
-| Webhooks                    | :x:                      | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| Custom processor            | :x:                      | :x:                     | :x:                     | :heavy_check_mark:      | :heavy_check_mark:     |
-| Slack                       | :x:                      | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| Trello                      | :x:                      | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| Jira                        | :x:                      | :x:                     | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| Asana                       | :x:                      | :x:                     | :x:                     | :heavy_check_mark:      | :heavy_check_mark:     |
-| Zapier                      | :x:                      | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| GitHub, GitLab, Bitbucket   | :x:                      | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| GitHub Enterprise           | :x:                      | :x:                     | :x:                     | :heavy_check_mark:      | :heavy_check_mark:     |
-| Azure Repos                 | :x:                      | :x:                     | :x:                     | :heavy_check_mark:      | :heavy_check_mark:     |
-| WordPress                   | :x:                      | :x:                     | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| HubSpot                     | :x:                      | :x:                     | :x:                     | :heavy_check_mark:      | :heavy_check_mark:     |
-| Contentful, Storyblok       | :x:                      | :x:                     | :x:                     | :heavy_check_mark:      | :heavy_check_mark:     |
-| Salesforce                  | :x:                      | :x:                     | :x:                     | Add-on                  | :heavy_check_mark:     |
-| Sketch, Figma, Adobe XD     | :x:                      | :x:                     | :x:                     | :heavy_check_mark:      | :heavy_check_mark:     |
-| Zendesk, Intercom           | :x:                      | :x:                     | :x:                     | :heavy_check_mark:      | :heavy_check_mark:     |
-| Google Cloud Storage        | :x:                      | :x:                     | :x:                     | :heavy_check_mark:      | :heavy_check_mark:     |
-| Single Sign On (SAML)       | :heavy_check_mark:       | :x:                     | :x:                     | Add-on                  | :heavy_check_mark:     |
-| Initial set up              | [via Sponsor Program][1] | :x:                     | :x:                     | :x:                     | :heavy_check_mark:     |
-| Implementation support      | [via Sponsor Program][1] | :x:                     | :x:                     | :x:                     | :heavy_check_mark:     |
-| Dedicated manager           | [via Sponsor Program][1] | :x:                     | :x:                     | :x:                     | :heavy_check_mark:     |
-| Personal onboarding         | [via Sponsor Program][1] | :x:                     | :x:                     | :x:                     | :heavy_check_mark:     |
-| 99% uptime guarantee        | :heavy_check_mark:       | :x:                     | :x:                     | :x:                     | :heavy_check_mark:     |
-| Basic support               | [via Sponsor Program][1] | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:      | :heavy_check_mark:     |
-| Priority support            | [via Sponsor Program][1] | :x:                     | :x:                     | :x:                     | :heavy_check_mark:     |
-| MAU                         | unlimited                | 50K                     | 200K                    | 1M                      | Custom                 |
-| Hosted keys                 | unlimited                | 5000                    | 10000                   | 30000                   | Custom                 |
-| Automations                 | :x:                      | 25                      | 50                      | 100                     | Custom (starts at 150) |
+| Feature                     | Localess                 | Start                | Essential            | Pro                  | Enterprise             |
+|-----------------------------|--------------------------|----------------------|----------------------|----------------------|------------------------|
+| **Price**                   | base on usage            | $140 per month       | $270 per month       | $990 per month       | :question:             |
+| Seats included              | unlimited                | 10                   | 10                   | 15                   | :question:             |
+| Extra user                  | not applicable           | $14 per user / month | $27 per user / month | $66 per user / month | :question:             |
+| **Costs**                   |                          |                      |                      |                      |                        |
+| 5 users                     | ~$5                      | $140                 | $270                 | $990                 | :question:             |
+| 10 users                    | ~$7                      | $140                 | $270                 | $990                 | :question:             |
+| 50 users                    | ~$10                     | $700                 | $1350                | $3300                | :question:             |
+| 100 users                   | ~$15                     | $1400                | $2700                | $6600                | :question:             |
+| **Basic**                   |                          |                      |                      |                      |                        |
+| Unlimited projects          | :heavy_check_mark:       | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| Collaborative online editor | :heavy_check_mark:       | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| Automations                 | :x:                      | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| Screenshots                 | :x:                      | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| Tasks                       | :x:                      | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| Branching                   | :x:                      | :x:                  | :x:                  | :heavy_check_mark:   | :heavy_check_mark:     |
+| Chained tasks               | :x:                      | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| Task locks                  | :x:                      | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| Inline machine translation  | :heavy_check_mark:       | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| Translation memory          | :x:                      | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| TM management               | :x:                      | :x:                  | :x:                  | :heavy_check_mark:   | :heavy_check_mark:     |
+| Translation history         | [#23][issue-23]          | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| Spelling/grammar            | :x:                      | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| Glossary                    | :x:                      | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| Shared Glossary             | :x:                      | :x:                  | :x:                  | :heavy_check_mark:   | :heavy_check_mark:     |
+| Translation upvoting        | :x:                      | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| User groups                 | :x:                      | :x:                  | :x:                  | :heavy_check_mark:   | :heavy_check_mark:     |
+| Web in-context editor       | :x:                      | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| Mobile SDK                  | :x:                      | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| Mobile insights             | :x:                      | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| API/CLI                     | :x:                      | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| Language auto-fill          | :x:                      | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| Project activity            | :x:                      | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| Translators' stats          | :x:                      | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| Auto snapshots              | :x:                      | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| Paged documents             | :x:                      | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| Custom statuses             | :x:                      | :x:                  | :x:                  | :heavy_check_mark:   | :heavy_check_mark:     |
+| Audit logs                  | :x:                      | :x:                  | :x:                  | Add-on               | :heavy_check_mark:     |
+| Vendor rate profiles        | :x:                      | :x:                  | :x:                  | Add-on               | :heavy_check_mark:     |
+| Webhooks                    | :x:                      | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| Custom processor            | :x:                      | :x:                  | :x:                  | :heavy_check_mark:   | :heavy_check_mark:     |
+| Slack                       | :x:                      | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| Trello                      | :x:                      | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| Jira                        | :x:                      | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| Asana                       | :x:                      | :x:                  | :x:                  | :heavy_check_mark:   | :heavy_check_mark:     |
+| Zapier                      | :x:                      | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| GitHub, GitLab, Bitbucket   | :x:                      | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| GitHub Enterprise           | :x:                      | :x:                  | :x:                  | :heavy_check_mark:   | :heavy_check_mark:     |
+| Azure Repos                 | :x:                      | :x:                  | :x:                  | :heavy_check_mark:   | :heavy_check_mark:     |
+| WordPress                   | :x:                      | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| HubSpot                     | :x:                      | :x:                  | :x:                  | :heavy_check_mark:   | :heavy_check_mark:     |
+| Contentful, Storyblok       | :x:                      | :x:                  | :x:                  | :heavy_check_mark:   | :heavy_check_mark:     |
+| Salesforce                  | :x:                      | :x:                  | :x:                  | Add-on               | :heavy_check_mark:     |
+| Sketch, Figma, Adobe XD     | :x:                      | :x:                  | :x:                  | :heavy_check_mark:   | :heavy_check_mark:     |
+| Zendesk, Intercom           | :x:                      | :x:                  | :x:                  | :heavy_check_mark:   | :heavy_check_mark:     |
+| Google Cloud Storage        | :x:                      | :x:                  | :x:                  | :heavy_check_mark:   | :heavy_check_mark:     |
+| Single Sign On (SAML)       | :heavy_check_mark:       | :x:                  | :x:                  | Add-on               | :heavy_check_mark:     |
+| Initial set up              | [via Sponsor Program][1] | :x:                  | :x:                  | :x:                  | :heavy_check_mark:     |
+| Implementation support      | [via Sponsor Program][1] | :x:                  | :x:                  | :x:                  | :heavy_check_mark:     |
+| Dedicated manager           | [via Sponsor Program][1] | :x:                  | :x:                  | :x:                  | :heavy_check_mark:     |
+| Personal onboarding         | [via Sponsor Program][1] | :x:                  | :x:                  | :x:                  | :heavy_check_mark:     |
+| 99% uptime guarantee        | :heavy_check_mark:       | :x:                  | :x:                  | :x:                  | :heavy_check_mark:     |
+| Basic support               | [via Sponsor Program][1] | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| Priority support            | [via Sponsor Program][1] | :x:                  | :x:                  | :x:                  | :heavy_check_mark:     |
+| MAU                         | unlimited                | 50K                  | 200K                 | 1M                   | Custom                 |
+| Hosted keys                 | unlimited                | 5000                 | 10000                | 30000                | Custom                 |
+| Automations                 | :x:                      | 25                   | 50                   | 100                  | Custom (starts at 150) |
 
 ## Crowdin
 
@@ -243,10 +243,10 @@ Keep in mind that different platforms try to achieve different requirements, and
 | **Price**                              | base on usage            | $29 per user / month | $210 per user / month | $369 per user / month | :question:           |
 | Linguist accounts per user             | unlimited                | 2                    | 10                    | Max. 10               | :question:           |
 | **Costs**                              |                          |                      |                       |                       |                      |
-| 5 users                                | ~$5                      | 29 * 5 = $145        | 210 * 5 = $1050       | 369 * 5 = $1845       | :question:           |
-| 10 users                               | ~$7                      | 29 * 10 = $290       | 210 * 10 = $2100      | 369 * 10 = $3690      | :question:           |
-| 50 users                               | ~$10                     | 29 * 50 = $1450      | 210 * 50 = $10500     | 369 * 50 = $18450     | :question:           |
-| 100 users                              | ~$15                     | 29 * 100 = $2900     | 210 * 100 = $21000    | 369 * 100 = $36900    | :question:           |
+| 5 users                                | ~$5                      | $145                 | $1050                 | $1845                 | :question:           |
+| 10 users                               | ~$7                      | $290                 | $2100                 | $3690                 | :question:           |
+| 50 users                               | ~$10                     | $1450                | $10500                | $18450                | :question:           |
+| 100 users                              | ~$15                     | $2900                | $21000                | $36900                | :question:           |
 | **Project management**                 |                          |                      |                       |                       |                      |
 | Project Dashboard                      | :x:                      | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
 | Project Template                       | :x:                      | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
