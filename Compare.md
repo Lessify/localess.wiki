@@ -25,7 +25,7 @@ Keep in mind that different platforms try to achieve different requirements, and
 | API Requests                                 | unlimited                | 100 / 5 min. / user  | 1000 / 5 min. / user | Custom API Rate Limit |
 | Users                                        | unlimited                | Max. 5 user seats    | Min. 5 user seats    | Min. 10 user seats    |
 | **Costs**                                    |                          |                      |                      |                       |
-| 5 users                                      | ~$5                      | 5 * 24 = $120        | :x:                  | :x:                   |
+| 5 users                                      | ~$5                      | 24 * 5 = $120        | :x:                  | :x:                   |
 | 10 users                                     | ~$7                      | :x:                  | 36 * 10 = $360       | :question:            |
 | 50 users                                     | ~$10                     | :x:                  | 36 * 50 = $1800      | :question:            |
 | 100 users                                    | ~$15                     | :x:                  | 36 * 100 = $3600     | :question:            |
