@@ -12,6 +12,9 @@ Every framework will allow you to configure url where your dictionary is located
 https://<host-domain-name>/api/v1/spaces/<space-id>/translations/<locale>.json
 ``
 
+### Angular
+
+Checkout [@lessify/angular-tools](https://www.npmjs.com/package/@lessify/angular-tools) to synchronize or export local and **Localess** translations.
 
 
 ### Angular Transloco
