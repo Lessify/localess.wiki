@@ -9,6 +9,7 @@ Here you can find the comparison between other products on the market:
 
 Keep in mind that different platforms try to achieve different requirements, and not all the time the **Localess** will match with competitors :
 
+- **Localess** is **Translation Management Tool**, and not a **Content Management System** (CMS).
 - On some platforms, you can order to translate the text with Professional Translation Agency. Where in the **Localess** we push more in the direction of **Google Translate AI** out-of-box.
 - On some platforms, you can have translate tasks, where again the target is to track Professional Translation Agency's progress.
 
@@ -63,7 +64,7 @@ Keep in mind that different platforms try to achieve different requirements, and
 | Zapier integration                           | :x:                      | :x:                  | :x:                  | :heavy_check_mark:    |
 | Custom integrations                          | :x:                      | :x:                  | :x:                  | :heavy_check_mark:    |
 | **Communication**                            |                          |                      |                      |                       |
-| Comments                                     | :x:                      | :x:                  | :heavy_check_mark:   | :heavy_check_mark:    |
+| Comments                                     | :heavy_check_mark:       | :x:                  | :heavy_check_mark:   | :heavy_check_mark:    |
 | Notifications                                | :x:                      | :x:                  | :heavy_check_mark:   | :heavy_check_mark:    |
 | Jobs                                         | :x:                      | :x:                  | :heavy_check_mark:   | :heavy_check_mark:    |
 | **Context**                                  |                          |                      |                      |                       |
@@ -73,7 +74,7 @@ Keep in mind that different platforms try to achieve different requirements, and
 | **Cost and process control**                 |                          |                      |                      |                       |
 | Two-factor authentication                    | :heavy_check_mark:       | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:    |
 | User roles and access control                | :heavy_check_mark:       | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:    |
-| Analytics                                    | :x:                      | :x:                  | :x:                  | :heavy_check_mark:    |
+| Analytics                                    | :heavy_check_mark:       | :x:                  | :x:                  | :heavy_check_mark:    |
 | Quality assurance                            | :x:                      | :x:                  | :x:                  | :heavy_check_mark:    |
 | Branching                                    | :x:                      | :x:                  | :x:                  | :heavy_check_mark:    |
 | **Enterprise support**                       |                          |                      |                      |                       |
@@ -84,9 +85,9 @@ Keep in mind that different platforms try to achieve different requirements, and
 | Single sign-on                               | :heavy_check_mark:       | :x:                  | :x:                  | :heavy_check_mark:    |
 | ISO and TISAX                                | :x:                      | :x:                  | :x:                  | :heavy_check_mark:    |
 | Custom contracts / agreements                | [via Sponsor Program][1] | :x:                  | :x:                  | :heavy_check_mark:    |
-| Spaces                                       | :x:                      | :x:                  | :x:                  | :heavy_check_mark:    |
+| Spaces                                       | :heavy_check_mark:       | :x:                  | :x:                  | :heavy_check_mark:    |
 | Teams                                        | :x:                      | :x:                  | :x:                  | :heavy_check_mark:    |
-| Activity tracking                            | :x:                      | :x:                  | :x:                  | :heavy_check_mark:    |
+| Activity tracking                            | [#27][issue-27]          | :x:                  | :x:                  | :heavy_check_mark:    |
 | Project-based user roles                     | :x:                      | :x:                  | :x:                  | :heavy_check_mark:    |
 | User role configuration                      | :x:                      | :x:                  | :x:                  | :heavy_check_mark:    |
 
@@ -120,19 +121,19 @@ Keep in mind that different platforms try to achieve different requirements, and
 | Spelling/grammar            | :x:                      | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
 | Glossary                    | :x:                      | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
 | Shared Glossary             | :x:                      | :x:                  | :x:                  | :heavy_check_mark:   | :heavy_check_mark:     |
-| Translation upvoting        | :x:                      | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| Translation up-voting       | :x:                      | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
 | User groups                 | :x:                      | :x:                  | :x:                  | :heavy_check_mark:   | :heavy_check_mark:     |
 | Web in-context editor       | :x:                      | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
 | Mobile SDK                  | :x:                      | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
 | Mobile insights             | :x:                      | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
-| API/CLI                     | :x:                      | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| API/CLI                     | :heavy_check_mark:       | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
 | Language auto-fill          | :x:                      | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
-| Project activity            | :x:                      | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
-| Translators' stats          | :x:                      | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| Project activity            | [#27][issue-27]          | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| Translators stats           | :heavy_check_mark:       | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
 | Auto snapshots              | :x:                      | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
 | Paged documents             | :x:                      | :x:                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
 | Custom statuses             | :x:                      | :x:                  | :x:                  | :heavy_check_mark:   | :heavy_check_mark:     |
-| Audit logs                  | :x:                      | :x:                  | :x:                  | Add-on               | :heavy_check_mark:     |
+| Audit logs                  | [#27][issue-27]          | :x:                  | :x:                  | Add-on               | :heavy_check_mark:     |
 | Vendor rate profiles        | :x:                      | :x:                  | :x:                  | Add-on               | :heavy_check_mark:     |
 | Webhooks                    | :x:                      | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
 | Custom processor            | :x:                      | :x:                  | :x:                  | :heavy_check_mark:   | :heavy_check_mark:     |
@@ -172,7 +173,7 @@ Keep in mind that different platforms try to achieve different requirements, and
 | **Price**                                  | base on usage            | $0 per month               | $49 per month          | $179 per month     | $450 per month         | :question:             |
 | **The Basics**                             |                          |                            |                        |                    |                        |                        |
 | Hosted words                               | unlimited                | 60 000                     | 60 000                 | 100 000            | 500 000                | 3 500 000              |
-| Translators                                | :x:                      | Public projects            | unlimited              | unlimited          | unlimited              | unlimited              |
+| Translators                                | via AI                   | Public projects            | unlimited              | unlimited          | unlimited              | unlimited              |
 | Public Project                             | :x:                      | unlimited                  | unlimited              | unlimited          | unlimited              | unlimited              |
 | Private Project                            | :heavy_check_mark:       | 1                          | 2                      | unlimited          | unlimited              | unlimited              |
 | Managers included                          | unlimited                | 0                          | 0                      | 5                  | 5                      | 10                     |
@@ -199,12 +200,12 @@ Keep in mind that different platforms try to achieve different requirements, and
 | Custom QA checks                           | :x:                      | :x:                        | :x:                    | :x:                | :heavy_check_mark:     | :heavy_check_mark:     |
 | Source text review                         | :x:                      | :x:                        | :x:                    | :x:                | :heavy_check_mark:     | :heavy_check_mark:     |
 | **Security and management**                |                          |                            |                        |                    |                        |                        |
-| Security log                               | :x:                      | :heavy_check_mark:         | :heavy_check_mark:     | :heavy_check_mark: | :heavy_check_mark:     | :heavy_check_mark:     |
+| Security log                               | [#27][issue-27]          | :heavy_check_mark:         | :heavy_check_mark:     | :heavy_check_mark: | :heavy_check_mark:     | :heavy_check_mark:     |
 | Custom domain name                         | :x:                      | :x:                        | :x:                    | :heavy_check_mark: | :heavy_check_mark:     | :heavy_check_mark:     |
 | Two-factor authentication                  | :x:                      | :x:                        | :x:                    | :x:                | :heavy_check_mark:     | :heavy_check_mark:     |
 | G Suite OAuth                              | :heavy_check_mark:       | :x:                        | :x:                    | :x:                | :heavy_check_mark:     | :heavy_check_mark:     |
 | Invoice billing                            | On Firebase              | :x:                        | :x:                    | :x:                | :heavy_check_mark:     | :heavy_check_mark:     |
-| IP allowlist                               | :x:                      | :x:                        | :x:                    | :x:                | :x:                    | :heavy_check_mark:     |
+| IP allow list                              | :x:                      | :x:                        | :x:                    | :x:                | :x:                    | :heavy_check_mark:     |
 | Single sign-on (SAML SSO)                  | :heavy_check_mark:       | :x:                        | :x:                    | :x:                | :x:                    | :heavy_check_mark:     |
 | Custom authorization methods               | :heavy_check_mark:       | :x:                        | :x:                    | :x:                | :x:                    | :heavy_check_mark:     |
 | High volume pricing                        | :x:                      | :x:                        | :x:                    | :x:                | :x:                    | :heavy_check_mark:     |
@@ -268,7 +269,7 @@ Keep in mind that different platforms try to achieve different requirements, and
 | Browser Editor                         | :heavy_check_mark:       | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
 | Mobile Editor                          | :x:                      | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
 | In-context Preview                     | :x:                      | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
-| Comments                               | :x:                      | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| Comments                               | :heavy_check_mark:       | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
 | **User management**                    |                          |                      |                       |                       |                      |
 | Linguist users                         | :heavy_check_mark:       | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
 | Guest users                            | :heavy_check_mark:       | :x:                  | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
@@ -299,7 +300,7 @@ Keep in mind that different platforms try to achieve different requirements, and
 | Price Lists                            | :x:                      | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
 | Quotes                                 | :x:                      | :x:                  | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
 | **Security**                           |                          |                      |                       |                       |                      |
-| Two-factor authentication              | :x:                      | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
+| Two-factor authentication              | :heavy_check_mark:       | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
 | Restrict access by IP addresses        | :x:                      | :x:                  | :x:                   | :heavy_check_mark:    | :heavy_check_mark:   |
 | **White-labeling**                     |                          |                      |                       |                       |                      |
 | Custom Logo                            | :x:                      | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
@@ -374,5 +375,7 @@ Keep in mind that different platforms try to achieve different requirements, and
 
 
 [1]: <https://github.com/sponsors/Lessify> "Sponsor Lessify"
+[2]: <https://www.npmjs.com/package/@lessify/angular-tools>
 
 [issue-23]: <https://github.com/Lessify/localess/issues/23>
+[issue-27]: <https://github.com/Lessify/localess/issues/27>
