@@ -13,6 +13,9 @@ Keep in mind that different platforms try to achieve different requirements, and
 - On some platforms, you can order to translate the text with Professional Translation Agency. Where in the **Localess** we push more in the direction of **Google Translate AI** out-of-box.
 - On some platforms, you can have translate tasks, where again the target is to track Professional Translation Agency's progress.
 
+## Price Trend
+
+![Price Trend](img/cost_trend.png)
 
 ## Phrase
 
@@ -27,9 +30,9 @@ Keep in mind that different platforms try to achieve different requirements, and
 | Users                                        | unlimited                | Max. 5 user seats    | Min. 5 user seats    | Min. 10 user seats    |
 | **Costs**                                    |                          |                      |                      |                       |
 | 5 users                                      | ~$5                      | $120                 | :x:                  | :x:                   |
-| 10 users                                     | ~$7                      | :x:                  | $360                 | :question:            |
-| 50 users                                     | ~$10                     | :x:                  | $1800                | :question:            |
-| 100 users                                    | ~$15                     | :x:                  | $3600                | :question:            |
+| 10 users                                     | ~$5                      | :x:                  | $360                 | :question:            |
+| 50 users                                     | ~$5                      | :x:                  | $1800                | :question:            |
+| 100 users                                    | ~$5                      | :x:                  | $3600                | :question:            |
 | **CAT features**                             |                          |                      |                      |                       |
 | Source copy editing                          | :heavy_check_mark:       | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:    |
 | Key tagging                                  | :heavy_check_mark:       | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:    |
@@ -102,9 +105,9 @@ Keep in mind that different platforms try to achieve different requirements, and
 | Extra user                  | not applicable           | $14 per user / month | $27 per user / month | $66 per user / month | :question:             |
 | **Costs**                   |                          |                      |                      |                      |                        |
 | 5 users                     | ~$5                      | $140                 | $270                 | $990                 | :question:             |
-| 10 users                    | ~$7                      | $140                 | $270                 | $990                 | :question:             |
-| 50 users                    | ~$10                     | $700                 | $1350                | $3300                | :question:             |
-| 100 users                   | ~$15                     | $1400                | $2700                | $6600                | :question:             |
+| 10 users                    | ~$5                      | $140                 | $270                 | $990                 | :question:             |
+| 50 users                    | ~$5                      | $700                 | $1350                | $3300                | :question:             |
+| 100 users                   | ~$5                      | $1400                | $2700                | $6600                | :question:             |
 | **Basic**                   |                          |                      |                      |                      |                        |
 | Unlimited projects          | :heavy_check_mark:       | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
 | Collaborative online editor | :heavy_check_mark:       | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
@@ -179,9 +182,9 @@ Keep in mind that different platforms try to achieve different requirements, and
 | Managers included                          | unlimited                | 0                          | 0                      | 5                  | 5                      | 10                     |
 | **Costs**                                  |                          |                            |                        |                    |                        |                        |
 | 5 users                                    | ~$5                      | $0                         | $49                    | $179               | $450                   | :question:             |
-| 10 users                                   | ~$7                      | $0                         | $49                    | $179               | $450                   | :question:             |
-| 50 users                                   | ~$10                     | $0                         | $49                    | $179               | $450                   | :question:             |
-| 100 users                                  | ~$15                     | $0                         | $49                    | $179               | $450                   | :question:             |
+| 10 users                                   | ~$5                      | $0                         | $49                    | $179               | $450                   | :question:             |
+| 50 users                                   | ~$5                      | $0                         | $49                    | $179               | $450                   | :question:             |
+| 100 users                                  | ~$5                      | $0                         | $49                    | $179               | $450                   | :question:             |
 | **Team cooperation**                       |                          |                            |                        |                    |                        |                        |
 | Public Project                             | :x:                      | :heavy_check_mark:         | :heavy_check_mark:     | :heavy_check_mark: | :heavy_check_mark:     | :heavy_check_mark:     |
 | Invite own translators                     | :heavy_check_mark:       | Public projects            | :heavy_check_mark:     | :heavy_check_mark: | :heavy_check_mark:     | :heavy_check_mark:     |
@@ -245,9 +248,9 @@ Keep in mind that different platforms try to achieve different requirements, and
 | Linguist accounts per user             | unlimited                | 2                    | 10                    | Max. 10               | :question:           |
 | **Costs**                              |                          |                      |                       |                       |                      |
 | 5 users                                | ~$5                      | $145                 | $1050                 | $1845                 | :question:           |
-| 10 users                               | ~$7                      | $290                 | $2100                 | $3690                 | :question:           |
-| 50 users                               | ~$10                     | $1450                | $10500                | $18450                | :question:           |
-| 100 users                              | ~$15                     | $2900                | $21000                | $36900                | :question:           |
+| 10 users                               | ~$5                      | $290                 | $2100                 | $3690                 | :question:           |
+| 50 users                               | ~$5                      | $1450                | $10500                | $18450                | :question:           |
+| 100 users                              | ~$5                      | $2900                | $21000                | $36900                | :question:           |
 | **Project management**                 |                          |                      |                       |                       |                      |
 | Project Dashboard                      | :x:                      | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
 | Project Template                       | :x:                      | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
@@ -326,9 +329,9 @@ Keep in mind that different platforms try to achieve different requirements, and
 | Additional                                                | $20 per 1M char.         | 1K / $4.90         | 1K / $3.90         | 1K / $2.50         | :question:         |
 | **Costs**                                                 |                          |                    |                    |                    |                    |
 | 5 users                                                   | ~$5                      | $0                 | $99                | $669               | :question:         |
-| 10 users                                                  | ~$7                      | $0                 | $99                | $669               | :question:         |
-| 50 users                                                  | ~$10                     | $0                 | $99                | $669               | :question:         |
-| 100 users                                                 | ~$15                     | $0                 | $99                | $669               | :question:         |
+| 10 users                                                  | ~$5                      | $0                 | $99                | $669               | :question:         |
+| 50 users                                                  | ~$5                      | $0                 | $99                | $669               | :question:         |
+| 100 users                                                 | ~$5                      | $0                 | $99                | $669               | :question:         |
 | **Core**                                                  |                          |                    |                    |                    |                    |
 | Users                                                     | unlimited                | unlimited          | unlimited          | unlimited          | unlimited          |
 | Languages                                                 | unlimited                | unlimited          | unlimited          | unlimited          | unlimited          |
