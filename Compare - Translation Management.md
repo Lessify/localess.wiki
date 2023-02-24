@@ -16,7 +16,6 @@ Keep in mind that different platforms try to achieve different requirements, and
 ## Price
 
 **Lessify** is Cloud Native application with resource optimized implementation.
-
 The cost is for usage of 10 content manager users and 200 000 active users. 
 
 ![Price](img/cost_trend.png)
