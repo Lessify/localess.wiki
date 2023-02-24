@@ -15,6 +15,8 @@ Keep in mind that different platforms try to achieve different requirements, and
 
 ## Price Trend
 
+Resource optimized implementation with 10 content manager users and 200 000 active users. 
+
 ![Price Trend](img/cost_trend.png)
 
 ## Phrase
