@@ -13,11 +13,12 @@ Keep in mind that different platforms try to achieve different requirements, and
 - On some platforms, you can order to translate the text with Professional Translation Agency. Where in the **Localess** we push more in the direction of **Google Translate AI** out-of-box.
 - On some platforms, you can have translate tasks, where again the target is to track Professional Translation Agency's progress.
 
-## Price Trend
+## Price
 
-Resource optimized implementation with 10 content manager users and 200 000 active users. 
+**Lessify** is Cloud Native application with resource optimized implementation.
+The cost is for usage of 10 content manager users and 200 000 active users. 
 
-![Price Trend](img/cost_trend.png)
+![Price](img/cost_trend.png)
 
 ## Phrase
 
