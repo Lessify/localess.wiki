@@ -1,54 +1,73 @@
 # Welcome to the Localess wiki!
 
 <h1 align="center">
-  <br/>
-  <img width="200px" src="./img/logo.png" alt="Localess"/>
+<br/>
+  <img width="200" src="src/android-chrome-512x512.png" alt="Localess"/>
   <br/>
   Localess
-  <br/>
+<br/>
 </h1>
 
 ![GitHub](https://img.shields.io/github/license/Lessify/localess?style=for-the-badge)
-![GitHub Workflow Status (branch)](https://img.shields.io/github/workflow/status/Lessify/localess/CI%20Tests/main?style=for-the-badge)
 ![GitHub Sponsors](https://img.shields.io/github/sponsors/Lessify?style=for-the-badge)
 ![GitHub Repo stars](https://img.shields.io/github/stars/Lessify/Localess?style=for-the-badge)
 
 [![Twitter URL](https://img.shields.io/twitter/url?label=Share%20on%20Twitter&style=for-the-badge&url=https%3A%2F%2Fgithub.com%2FLessify%2Flocaless)](https://twitter.com/intent/tweet?text=Easy%20way%20to%20manage%20your%20app%20localisation&url=https://github.com/Lessify/localess&hashtags=i18n,internationalization,localization)
 ![Twitter Follow](https://img.shields.io/twitter/follow/Lessifyio?style=for-the-badge)
 
-The **Localess** it is a translation management tool with Artificial Intelligence integration.
-The application is design to be deployed in **Firebase**.
+**Localess** is a powerful translation management tool and content management system built using **Angular** and **Firebase**.
+With **Localess**, you can easily manage and translate your website or app content into multiple languages, and it uses Artificial Intelligence to translate faster.
+The user-friendly interface makes it easy to navigate and the Firebase integration ensures that your translations are stored securely and can be easily accessed from anywhere.
+Whether you're a developer looking to expand your app's reach or a business owner looking to expand your online presence in new markets,
+**Localess** is the perfect solution for your localization needs.
 
 **Facts**
 
 - It is **Free** forever, you or your company doesn't need to pay.
 - It is **Open Source** Software, you also can contribute with code and feedback.
 - You pay only for infrastructure where you deploy the **Localess**.
-- **Localess** is a translation management tool, and not a **Content Management System (CMS)**.
 
-
-![System Design](img/app_animation.gif)
+![Localess Video](https://github.com/Lessify/localess/wiki/img/app_animation.gif)
 
 ## Supporting Localess & Lessify Project
-Localess is part of the Lessify Project, is an open source project with its ongoing development made possible entirely by the support of Sponsors.
-If you would like to become a sponsor, please consider:
+
+**Lessify** is an innovative software company focused on open-source technology and simplifying software for users.
+With a commitment to transparency and collaboration, Lessify is dedicated to creating user-friendly software accessible to everyone.
+
+**Localess** is part of the **Lessify Project**, is an open source project with its ongoing development made possible entirely by the support of Sponsors.
+
+Our mission is to create software that's accessible, reliable, and easy to use.
+By being sponsored on GitHub, we can focus on improving our projects and building a stronger community.
+With your support, we can cover expenses such as hosting, development costs, and more while providing exclusive updates, features, and benefits.
+
+Thank you for considering sponsoring us on GitHub!
 
 ## Key Features
 
-- Edit your localisation content in real time
-- Translate with Google Translate
-- No application build required anymore
-- Publish your changes (instant update)
-- Google CDN Integration (very fast response time, about 300ms for 125kb of 5000 translations)
-- Import / Export content between environments and applications
-- User Management. with different roles : VIEW, EDIT, WRITE, ADMIN
-- Integration with any programming language
-- Few lines of integration with your project
+- Translation Management Tool :
+    - Edit your localisation content in real time.
+    - Translate with help of Artificial Intelligence (Google Translate).
+    - No application build required anymore.
+- Content Management System :
+    - Define shape of your content data with Schematics.
+    - Define Validation for quality data.
+    - Create hierarchical content.
+- Low code platform.
+- Publish your changes with instant application.
+- Google CDN Integration (very fast response time, about 20ms for 5000 translations).
+- Easy way to migrate or back data with Import / Export feature.
+- User Management with granular permissions.
+- Integration via API with any kind of application and language.
 
-## System Design
-**Localess** is using Firebase products to run the application. 
+## Documentation
+1. [Overview](https://github.com/Lessify/localess/wiki)
+2. [Setup](https://github.com/Lessify/localess/wiki/Setup)
+3. [Integration](https://github.com/Lessify/localess/wiki/Integration)
 
-![System Design](img/system-design.png)
+## How it works
+**Localess** is using Firebase products to run the application.
+
+![System Design](https://github.com/Lessify/localess/wiki/img/system-design.png)
 
 Lessify UI is design to manage data in firestore, authentication and storage via Firebase SDK.
 Generated data used by exposed API's is store in Storage to make it even faster to access and GCP CDN will cache it for even faster response.

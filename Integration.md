@@ -9,7 +9,7 @@ To integrate with any framework you will need only to know the locale url.
 Every framework will allow you to configure url where your dictionary is located.
 
 ``
-https://<host-domain-name>/api/v1/spaces/<space-id>/translations/<locale>.json
+https://<host-domain-name>/api/v1/spaces/<space-id>/translations/<locale>
 ``
 
 ### Angular
@@ -25,7 +25,7 @@ export class TranslocoHttpLoader implements TranslocoLoader {
   constructor(private readonly http: HttpClient) {}
 
   getTranslation(lang: string): Observable<Translation> {
-    return this.http.get<Translation>(`https://<host-domain-name>/api/v1/spaces/<space-id>/translations/${lang}.json`);
+    return this.http.get<Translation>(`https://<host-domain-name>/api/v1/spaces/<space-id>/translations/${lang}`);
   }
 }
 ```
