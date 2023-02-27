@@ -12,6 +12,7 @@ All paths are redirection to cached CDN version. Please fallow the redirect from
 | /api/v1/spaces/:spaceId/translations/:locale        | **spaceId** - space unique identifier <br/> **locale** - locale id                                                                      |
 | /api/v1/spaces/:spaceId/links                       | **spaceId** - space unique identifier <br/> Query parameters : **kind** = 'PAGE' or 'FOLDER', **startSlug** = filter by start with slug |
 | /api/v1/spaces/:spaceId/contents/:contentId/:locale | **spaceId** - space unique identifier <br/> **contentId** - content unique identifier <br/> **locale** - locale id                      |
+| /api/v1/spaces/:spaceId/assets/:assetId             | **spaceId** - space unique identifier <br/> **assetId** - asset unique identifier                                                       |
 
 ## Translations
 
