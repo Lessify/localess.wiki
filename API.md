@@ -7,12 +7,13 @@ Hosting domain names:
 
 All paths are redirection to cached CDN version. Please fallow the redirect from response.
 
-| Path                                         | Description                                                                                                                                 |
-|----------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
-| /api/v1/spaces/:spaceId/translations/:locale | **spaceId** - space unique identifier <br/> **locale** - locale id                                                                          |
-| /api/v1/spaces/:spaceId/links                | **spaceId** - space unique identifier <br/> Query parameters : **kind** = 'DOCUMENT' or 'FOLDER', **startSlug** = filter by start with slug |
-| /api/v1/spaces/:spaceId/contents/:contentId  | **spaceId** - space unique identifier <br/> **contentId** - content unique identifier <br/> Query parameters : **locale** - locale id       |
-| /api/v1/spaces/:spaceId/assets/:assetId      | **spaceId** - space unique identifier <br/> **assetId** - asset unique identifier                                                           |
+| Path                                          | Description                                                                                                                                 |
+|-----------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
+| /api/v1/spaces/:spaceId/translations/:locale  | **spaceId** - space unique identifier <br/> **locale** - locale id                                                                          |
+| /api/v1/spaces/:spaceId/links                 | **spaceId** - space unique identifier <br/> Query parameters : **kind** = 'DOCUMENT' or 'FOLDER', **startSlug** = filter by start with slug |
+| /api/v1/spaces/:spaceId/contents/slugs/:slugs | **spaceId** - space unique identifier <br/> **slugs** - full slug of content <br/> Query parameters : **locale** - locale id                |
+| /api/v1/spaces/:spaceId/contents/:contentId   | **spaceId** - space unique identifier <br/> **contentId** - content unique identifier <br/> Query parameters : **locale** - locale id       |
+| /api/v1/spaces/:spaceId/assets/:assetId       | **spaceId** - space unique identifier <br/> **assetId** - asset unique identifier                                                           |
 
 ## Translations
 
