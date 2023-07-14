@@ -151,6 +151,7 @@ importLocaleJson(us-central1)
 ````
 You can fix it by deleting the function from one of next places :
 - Google Cloud Platform Console -> Cloud Functions
+- Google Cloud Platform Console -> Cloud Run
 - Firebase Console -> Functions
 
 ### Errors in the User Interface
