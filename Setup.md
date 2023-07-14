@@ -130,6 +130,15 @@ Enable **Eventarc API** in Marketplace.
 
 Check [Cloud API's to be enabled](#cloud-apis-to-be-enabled) section.
 
+#### IAM Roles verification
+````
+functions: Failed to verify the project has the correct IAM bindings for a successful deployment.
+functions: You can either re-run `firebase deploy` as a project owner or manually run the following set of `gcloud` commands:
+...
+````
+Fallow the provided instructions. You can execute them in the project console.
+
+
 #### Function require manual deletion
 ````
 Error: The following functions are found in your project but do not exist in your local source code:
