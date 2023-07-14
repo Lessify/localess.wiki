@@ -134,7 +134,12 @@ Check [Cloud API's to be enabled](#cloud-apis-to-be-enabled) section.
 ````
 functions: Failed to verify the project has the correct IAM bindings for a successful deployment.
 functions: You can either re-run `firebase deploy` as a project owner or manually run the following set of `gcloud` commands:
-...
+functions: `gcloud projects add-iam-policy-binding PROJECT_NAME --member=serviceAccount:service-project_id@gs-project-accounts.iam.gserviceaccount.com --role=roles/pubsub.publisher`
+functions: `gcloud projects add-iam-policy-binding PROJECT_NAME --member=serviceAccount:service-project_id@gcp-sa-pubsub.iam.gserviceaccount.com --role=roles/iam.serviceAccountTokenCreator`
+functions: `gcloud projects add-iam-policy-binding PROJECT_NAME --member=serviceAccount:project_id-compute@developer.gserviceaccount.com --role=roles/run.invoker`
+functions: `gcloud projects add-iam-policy-binding PROJECT_NAME --member=serviceAccount:project_id-compute@developer.gserviceaccount.com --role=roles/eventarc.eventReceiver`
+
+Error: We failed to modify the IAM policy for the project. The functions deployment requires specific roles to be granted to service agents, otherwise the deployment will fail.
 ````
 Fallow the provided instructions. You can execute them in the project console.
 
