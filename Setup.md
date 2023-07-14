@@ -63,6 +63,8 @@ The **CloudBuild** account (@cloudbuild.gserviceaccount.com) should have next Ro
 ### Cloud API's to be enabled
 - Cloud Functions API
 - Artifact Registry API
+- Cloud Run API
+- Eventarc API
 - Cloud Translation API
 
 ### Create Firebase Community Builder image
@@ -109,6 +111,22 @@ Check [Cloud API's to be enabled](#cloud-apis-to-be-enabled) section.
 artifactregistry: missing required API artifactregistry.googleapis.com. Enabling now...
 ````
 Enable **Artifact Registry API** in Marketplace.
+
+Check [Cloud API's to be enabled](#cloud-apis-to-be-enabled) section.
+
+#### Cloud Run API not enabled
+````
+functions: missing required API run.googleapis.com. Enabling now...
+````
+Enable **Cloud Run API** in Marketplace.
+
+Check [Cloud API's to be enabled](#cloud-apis-to-be-enabled) section.
+
+#### Eventarc API not enabled
+````
+functions: missing required API eventarc.googleapis.com. Enabling now...
+````
+Enable **Eventarc API** in Marketplace.
 
 Check [Cloud API's to be enabled](#cloud-apis-to-be-enabled) section.
 
