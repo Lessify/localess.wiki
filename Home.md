@@ -2,7 +2,7 @@
 
 <h1 align="center">
 <br/>
-  <img width="200" src="src/android-chrome-512x512.png" alt="Localess"/>
+  <img width="200" src="img/logo.png" alt="Localess"/>
   <br/>
   Localess
 <br/>
