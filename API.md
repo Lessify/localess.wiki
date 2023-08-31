@@ -25,7 +25,7 @@ Please fallow the redirect from response.
 
 ### Translations
 
-Path: ``/api/v1/spaces/:spaceId/translations/:locale``
+Path: ```/api/v1/spaces/:spaceId/translations/:locale```
 
 Path Parameters:
 - **spaceId** - space unique identifier
