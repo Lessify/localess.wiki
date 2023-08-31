@@ -15,6 +15,8 @@ Only **Admin** and **Space Manager** can create **Access Tokens**.
 
 All your requests should contain additional query parameter with name **token**, with exact token created under **Access Token** Settings.
 
+In case token is omitted or wrong, endpoint will return status code 404
+
 ## Cache
 
 All paths are redirected to cached CDN version.
