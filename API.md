@@ -1,22 +1,40 @@
 You will need to know your **Firebase project ID**, **Space ID** and host domain name.
 
+## Domain Names
+
 Hosting domain names:
 - `<firebase-project-id>.web.app`
 - `<firebase-project-id>.firebaseapp.com`
 - `custom domain name`
 
-All paths are redirection to cached CDN version. Please fallow the redirect from response.
+## Authentication
 
-| Path                                          | Description                                                                                                                                 |
-|-----------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
-| /api/v1/spaces/:spaceId/translations/:locale  | **spaceId** - space unique identifier <br/> **locale** - locale id                                                                          |
-| /api/v1/spaces/:spaceId/links                 | **spaceId** - space unique identifier <br/> Query parameters : **kind** = 'DOCUMENT' or 'FOLDER', **startSlug** = filter by start with slug |
-| /api/v1/spaces/:spaceId/contents/slugs/:slugs | **spaceId** - space unique identifier <br/> **slugs** - full slug of content <br/> Query parameters : **locale** - locale id                |
-| /api/v1/spaces/:spaceId/contents/:contentId   | **spaceId** - space unique identifier <br/> **contentId** - content unique identifier <br/> Query parameters : **locale** - locale id       |
-| /api/v1/spaces/:spaceId/assets/:assetId       | **spaceId** - space unique identifier <br/> **assetId** - asset unique identifier                                                           |
+Create **Access Token** under Space Settings.
 
-## Translations
+Only **Admin** and **Space Manager** can create **Access Tokens**.
 
+All your requests should contain additional query parameter with name **token**, with exact token created under **Access Token** Settings.
+
+## Cache
+
+All paths are redirected to cached CDN version.
+
+## Endpoints
+
+Please fallow the redirect from response.
+
+### Translations
+
+Path: `/api/v1/spaces/:spaceId/translations/:locale`
+
+Path Parameters:
+- **spaceId** - space unique identifier
+- **locale** - locale id
+
+Query Parameters:
+- **cv** - cache version
+
+Response Example:
 ````json
 {
   "KEY_1": "VALUE_1",
@@ -26,8 +44,21 @@ All paths are redirection to cached CDN version. Please fallow the redirect from
 }
 ````
 
-## Links
+### Links
 
+Path: `/api/v1/spaces/:spaceId/links`
+
+Path Parameters:
+- **spaceId** - space unique identifier
+- **locale** - locale id
+
+Query Parameters:
+- **kind** = 'DOCUMENT' or 'FOLDER'
+- **startSlug** = filter by start with slug
+- **cv** - cache version
+- **token** - access token
+
+Response Example:
 ````json
 {
   "6ctsdZzS3h5VLFrUjMwI": {
@@ -54,8 +85,36 @@ All paths are redirection to cached CDN version. Please fallow the redirect from
 }
 ````
 
-## Content 
+### Content
 
+#### Content By Slug
+Path: `/api/v1/spaces/:spaceId/contents/slugs/:slugs`
+
+Path Parameters:
+- **spaceId** - space unique identifier
+- **slugs** - full slug of content
+
+Query Parameters:
+- **locale** - locale id
+- **version** - 'draft' in case you are interested in saved, otherwise omit it to get published version
+- **cv** - cache version
+- **token** - access token
+
+#### Content By ID
+
+Path: `/api/v1/spaces/:spaceId/contents/:contentId`
+
+Path Parameters:
+- **spaceId** - space unique identifier
+- **contentId** - content unique identifier
+
+Query Parameters:
+- **locale** - locale id
+- **version** - 'draft' in case you are interested in saved, otherwise omit it to get published version
+- **cv** - cache version
+- **token** - access token
+
+Response Example:e
 ````json
 {
   "id": "AKTQMYSd56UQrR0HERSM",
@@ -75,3 +134,15 @@ All paths are redirection to cached CDN version. Please fallow the redirect from
   }
 }
 ````
+
+### Asset
+
+Path: `/api/v1/spaces/:spaceId/assets/:assetId`
+
+Path Parameters:
+- **spaceId** - space unique identifier
+- **assetId** - asset unique identifier
+
+Query Parameters:
+- **w** - width of asset in case asset is type 'image/*', excluding vector images like SVG. Otherwise omit it to get original version
+- **download** - set to 'true' in case asset needs to be downloaded, otherwise omit it inline version
