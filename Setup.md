@@ -58,7 +58,7 @@ The **CloudBuild** account (@cloudbuild.gserviceaccount.com) should have next Ro
 - Cloud Build Service Account
 - Cloud Functions Developer
 - Firebase Admin
-- Service Account Use
+- Service Account User
 
 ### Cloud API's to be enabled
 - Cloud Functions API
