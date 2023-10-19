@@ -8,8 +8,6 @@
 
 ## Help
 
-[Get Started / Setup](Setup)
-
-[API](API)
-
-[Integration](Integration)
+[Get Started / Setup](Setup)<br/>
+[API](API)<br/>
+[Integration](Integration)<br/>
