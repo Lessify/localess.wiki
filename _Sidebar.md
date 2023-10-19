@@ -6,7 +6,7 @@
 
 ## Compare
 
-[Translation Management](./compare/Translation-Management)
+[Translation Management](Translation-Management)
 
 ## API
 
