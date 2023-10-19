@@ -1,6 +1,6 @@
 # Pages
 
-[Home](Home.md)
+[Home](.)
 
 ## Setup
 
