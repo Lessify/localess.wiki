@@ -2,11 +2,14 @@
 
 [Home](.)
 
-## Setup
-
 ## Compare
 
 [Translation Management](Compare-Translation-Management)
 
-## API
+## Help
 
+[Get Started / Setup](Setup)
+
+[API](API)
+
+[Integration](Integration)
