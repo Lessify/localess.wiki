@@ -32,3 +32,23 @@ And 3 Filtration fields :
 
 ![Translations Add](./img/translations/add.png)
 
+In the **Add Translation** form you can find the form with next fields :
+
+- **Name** - Unique Translation ID used in your application
+- **Description** - Short translation description in case required.
+- **Value** - Original content in for the Default Locale
+- **Label** - Label Translation with labels
+- **Translate** - In case you would like to translate other locales
+
+## Edit
+
+![Translations Main](./img/translations/main.png)
+
+You can edit a translation by clicking on it on left side of menu.
+
+How you can see middle part of the UI is filled with current selected translation.
+In the top Dropdown **Source Locale** you can choose a locale your content should be shown in.
+In the middle Dropdown **Target Locale** you can choose a locale your content should be edited.
+
+The Right side of the screen you can find action buttons like **EDIT** and **DELETE**, and meta-data related the selected entity.
+
