@@ -5,7 +5,8 @@
 ## Features
 
 [Translation](Feature-Translation)<br/>
-[Schema](Feature-Schema.md)<br/>
+[Translation ++](transl/Feature-Translation)<br/>
+[Schema](Feature-Schema)<br/>
 [Content](Feature-Content)<br/>
 [Assets](Feature-Assets)<br/>
 [Tasks](Feature-Translation)<br/>
