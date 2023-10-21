@@ -4,11 +4,11 @@
 
 ## Features
 
-[Translations](Feature-Translations)<br/>
+[Translation](Feature-Translation)<br/>
 [Content](Feature-Content)<br/>
 [Assets](Feature-Assets)<br/>
-[Schemas](Feature-Schemas)<br/>
-[Tasks](Feature-Translations)<br/>
+[Schema](Feature-Schema)<br/>
+[Tasks](Feature-Translation)<br/>
 
 ## Compare
 

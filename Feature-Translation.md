@@ -9,13 +9,13 @@ It is great for collaboration in your team, and even with teams across borders.
 
 In the side menu select **Translations**. For the first time you will land on empty page where you can start adding your translation.
 
-![Translations Empty Screen](./img/translations/main-empty.png)
+![Translation Empty Screen](./img/translation/main-empty.png)
 
 Here you can manage all your application translations.
 
 ## Toolbar
 
-![Translations Toolbar](./img/translations/toolbar.png)
+![Translation Toolbar](./img/translation/toolbar.png)
 
 In the Module Toolbar you can find two main buttons :
 
@@ -30,7 +30,7 @@ And 3 Filtration fields :
 
 ## Add Translation
 
-![Translations Add](./img/translations/add.png)
+![Translation Add](./img/translation/add.png)
 
 In the **Add Translation** form you can find the form with next fields :
 
@@ -40,9 +40,9 @@ In the **Add Translation** form you can find the form with next fields :
 - **Label** - Label Translation with labels
 - **Translate** - In case you would like to translate other locales
 
-## Edit
+## Edit Translation
 
-![Translations Main](./img/translations/main.png)
+![Translation Main](./img/translation/main.png)
 
 You can edit a translation by clicking on it on left side of menu.
 
