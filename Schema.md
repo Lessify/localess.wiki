@@ -31,7 +31,7 @@ In the **Add Schema** form you can find the form with next fields :
 
 In the main Schema Screen, in the action section you will find pencil icon for **EDIT** action.
 
-![Schema Edit](../img/schema/edit.png)
+![Schema Edit](./img/schema/edit.png)
 
 Here you can find next form fields :
 
