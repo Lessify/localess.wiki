@@ -37,7 +37,26 @@ Here you can find next form fields :
 
 - **Name** - Unique name used in generated JSON in APIs
 - **Display Name** - Name exposed to user in UI.
-- **Preview Field** - 
-- **Preview Image** - 
-- **Fields** - 
+- **Preview Field** - Filed that will appear in Schema overview in Content Editor.
+- **Preview Image** - Image will appear on Schema mouse over in Content Editor.
+- **Fields** - Fields definition that define Content shape.
 
+A list of all schema kinds available :
+
+- Text
+- Text Area
+- Mark Down
+- Number
+- Color
+- Date
+- Date Time
+- Boolean
+- Option
+- Options
+- Link
+- Reference
+- References
+- Asset
+- Assets
+- Schema
+- Schemas
