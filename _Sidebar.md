@@ -5,7 +5,7 @@
 ## Features
 
 [Translation](Feature-Translation)<br/>
-[Schema](Feature-Schema)<br/>
+[Schema](Feature-Schema)
 - Text
 - Text Area
 - Mark Down
@@ -23,6 +23,7 @@
 - Assets
 - Schema
 - Schemas
+<br/>
 [Content](Feature-Content)<br/>
 [Assets](Feature-Assets)<br/>
 [Tasks](Feature-Translation)<br/>
