@@ -5,6 +5,8 @@
 ## Features
 
 - [Translation](Feature-Translation)
+- [Content](Feature-Content)
+- [Assets](Feature-Assets)
 - [Schema](Feature-Schema)
   - Text
   - Text Area
@@ -23,8 +25,6 @@
   - Assets
   - Schema
   - Schemas
-- [Content](Feature-Content)
-- [Assets](Feature-Assets)
 - [Tasks](Feature-Translation)
 
 ## Compare
