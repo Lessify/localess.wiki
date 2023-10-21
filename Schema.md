@@ -46,7 +46,7 @@ A list of all schema kinds available :
 - [TextArea](Schema-TextArea)
 - [MarkDown](Schema-Markdown)
 - [Number](Schema-Number)
-- Color
+- [Color](Schema-Color)
 - Date
 - Date Time
 - Boolean
