@@ -47,9 +47,9 @@ A list of all schema kinds available :
 - [MarkDown](Schema-Markdown)
 - [Number](Schema-Number)
 - [Color](Schema-Color)
-- Date
-- Date Time
-- Boolean
+- [Date](Schema-Date)
+- [DateTime](Schema-DateTime)
+- [Boolean](Schema-Boolean)
 - Option
 - Options
 - Link

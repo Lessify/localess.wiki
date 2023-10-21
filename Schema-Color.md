@@ -1,4 +1,4 @@
-Any color.
+A color in `#rrggbb` hexadecimal format.
 
 ![Schema Color Kind](./img/schema/kind-color.png)
 
