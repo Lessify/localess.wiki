@@ -42,7 +42,7 @@ In the **Add Translation** form you can find the form with next fields :
 
 ## Edit Translation
 
-![Translation Main](./img/translation/main.png)
+![Translation Edit](./img/translation/main.png)
 
 You can edit a translation by clicking on it on left side of menu.
 

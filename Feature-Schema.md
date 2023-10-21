@@ -29,3 +29,15 @@ In the **Add Schema** form you can find the form with next fields :
 
 ## Edit / Design Schema 
 
+In the main Schema Screen, in the action section you will find pencil icon for **EDIT** action.
+
+![Schema Edit](./img/schema/edit.png)
+
+Here you can find next form fields :
+
+- **Name** - Unique name used in generated JSON in APIs
+- **Display Name** - Name exposed to user in UI.
+- **Preview Field** - 
+- **Preview Image** - 
+- **Fields** - 
+
