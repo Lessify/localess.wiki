@@ -4,7 +4,7 @@
 
 ## Features
 
-- [Translation](Feature-Translation)
+- [Translation](Translation)
 - [Content](Feature-Content)
 - [Assets](Feature-Assets)
 - [Schema](Schema)
