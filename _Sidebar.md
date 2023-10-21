@@ -7,9 +7,8 @@
 - [Translation](Feature-Translation)
 - [Content](Feature-Content)
 - [Assets](Feature-Assets)
-- [Schema Feature](Feature-Schema)
 - [Schema](Schema)
-  - Text
+  - [Text](Schema-Text)
   - Text Area
   - Mark Down
   - Number
