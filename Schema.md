@@ -50,9 +50,9 @@ A list of all schema kinds available :
 - [Date](Schema-Date)
 - [DateTime](Schema-DateTime)
 - [Boolean](Schema-Boolean)
-- Option
-- Options
-- Link
+- [Single Option](Schema-Option)
+- [Multiple Options](Schema-Options)
+- [Link](Schema-Link)
 - Reference
 - References
 - Asset
