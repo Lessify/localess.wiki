@@ -42,7 +42,6 @@ Here you can find next form fields :
 - **Fields** - Fields definition that define Content shape.
 
 A list of all schema kinds available :
-
 - Text
 - Text Area
 - Mark Down

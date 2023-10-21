@@ -6,6 +6,23 @@
 
 [Translation](Feature-Translation)<br/>
 [Schema](Feature-Schema)<br/>
+- Text
+- Text Area
+- Mark Down
+- Number
+- Color
+- Date
+- Date Time
+- Boolean
+- Option
+- Options
+- Link
+- Reference
+- References
+- Asset
+- Assets
+- Schema
+- Schemas
 [Content](Feature-Content)<br/>
 [Assets](Feature-Assets)<br/>
 [Tasks](Feature-Translation)<br/>
