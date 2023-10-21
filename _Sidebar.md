@@ -9,9 +9,9 @@
 - [Assets](Feature-Assets)
 - [Schema](Schema)
   - [Text](Schema-Text)
-  - Text Area
-  - Mark Down
-  - Number
+  - [TextArea](Schema-TextArea)
+  - [MarkDown](Schema-Markdown)
+  - [Number](Schema-Number)
   - Color
   - Date
   - Date Time

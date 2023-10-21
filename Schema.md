@@ -19,7 +19,7 @@ In the Module Toolbar you can find one main buttons :
 
 ![Schema Add](./img/schema/add.png)
 
-In the **Add Schema** form you can find the form with next fields :
+In the **Add Schema** form you can find the next fields :
 
 - **Name** - Unique name used in generated JSON in APIs
 - **Display Name** - Name exposed to user in UI.
@@ -43,9 +43,9 @@ Here you can find next form fields :
 
 A list of all schema kinds available :
 - [Text](Schema-Text)
-- Text Area
-- Mark Down
-- Number
+- [TextArea](Schema-TextArea)
+- [MarkDown](Schema-Markdown)
+- [Number](Schema-Number)
 - Color
 - Date
 - Date Time
