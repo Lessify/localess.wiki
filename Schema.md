@@ -57,5 +57,5 @@ A list of all schema kinds available :
 - [References](Schema-References)
 - [Asset](Schema-Asset)
 - [Assets](Schema-Assets)
-- Schema
-- Schemas
+- [Schema](Schema-Schema)
+- [Schemas](Schema-Schemas)
