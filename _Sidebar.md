@@ -19,10 +19,10 @@
   - [Single Option](Schema-Option)
   - [Multiple Options](Schema-Options)
   - [Link](Schema-Link)
-  - Reference
-  - References
-  - Asset
-  - Assets
+  - [Reference](Schema-Reference)
+  - [References](Schema-References)
+  - [Asset](Schema-Asset)
+  - [Assets](Schema-Assets)
   - Schema
   - Schemas
 - [Tasks](Feature-Translation)
