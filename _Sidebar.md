@@ -6,7 +6,7 @@
 
 - [Translation](Translation)
 - [Content](Feature-Content)
-- [Assets](Feature-Assets)
+- [Assets](Assets)
 - [Schema](Schema)
   - [Asset](Schema-Asset)
   - [Assets](Schema-Assets)
