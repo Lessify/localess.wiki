@@ -11,7 +11,7 @@ Here you can manage all your application assets.
 
 ![Asset Toolbar](./img/asset/toolbar.png)
 
-In the Module Toolbar you can find one main buttons :
+In the Module Toolbar you can find two main buttons :
 
 - **Upload Assets** - upload list of files.
 - **Create Folder** - add new Folder Entity.
