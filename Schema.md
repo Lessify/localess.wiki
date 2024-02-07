@@ -26,12 +26,13 @@ In the **Add Schema** form you can find the next fields :
 - **Type** - A schema can be of two types :
   - **ROOT** - for document content.
   - **NODE** - for nested objects inside other schema.
+  - **ENUM** - enumeration of static values.
 
-## Edit / Design Schema 
+## ROOT and NODE 
 
 In the main Schema Screen, in the action section you will find pencil icon for **EDIT** action.
 
-![Schema Edit](./img/schema/edit.png)
+![Schema Edit](./img/schema/edit-root-node.png)
 
 Here you can find next form fields :
 
@@ -59,3 +60,15 @@ A list of all schema kinds available :
 - [Schemas](Schema-Schemas)
 - [Text](Schema-Text)
 - [TextArea](Schema-TextArea)
+
+## ENUM
+
+In the main Schema Screen, in the action section you will find pencil icon for **EDIT** action.
+
+![Schema Edit](./img/schema/edit-enum.png)
+
+Here you can find next form fields :
+
+- **Name** - Unique name used in generated JSON in APIs
+- **Display Name** - Name exposed to user in UI.
+- **Values** - Values for enumerations with Name and Values. Names will be used in UI and values in REST JSON.

@@ -12,6 +12,9 @@ In the **Edit Field** form you can find the next fields :
 - **Default Value** - The value applied at Content Creation.
 - **Min Values** - A minimal allowed values.
 - **Max Values** - A maximum allowed values.
+- **Source** - It can be :
+  - **Self** - Values will be provided from the schema **Options** field.
+  - And Other previously defined Enumeration Schema.
 - **Options** - List of available options. Every option will contain :
   - **Name** - Name exposed in the Content Editor.
   - **Value** - Value assigned to selected option, it will appear in APIs.
