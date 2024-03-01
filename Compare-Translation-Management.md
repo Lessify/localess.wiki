@@ -53,6 +53,7 @@ The cost is for usage of 10 content manager users and 200 000 active users.
 | **Integrations**                             |                                      |                      |                      |                       |
 | API                                          | :heavy_check_mark:                   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:    |
 | Advanced API                                 | :x:                                  | :x:                  | :heavy_check_mark:   | :heavy_check_mark:    |
+| Open API Specification                       | :heavy_check_mark:                   | :x:                  | :x:                  | :x:                   |
 | File format conversion and syntax validation | :x:                                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:    |
 | Over the air mobile SDK (Android and iOS)    | :x:                                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:    |
 | Slack integration                            | :x:                                  | :x:                  | :heavy_check_mark:   | :heavy_check_mark:    |
@@ -142,6 +143,7 @@ The cost is for usage of 10 content manager users and 200 000 active users.
 | Audit logs                  | :heavy_check_mark: + [#27][issue-27] | :x:                  | :x:                  | Add-on               | :heavy_check_mark:     |
 | Vendor rate profiles        | :x:                                  | :x:                  | :x:                  | Add-on               | :heavy_check_mark:     |
 | Webhooks                    | :x:                                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
+| Open API Specification      | :heavy_check_mark:                   | :x:                  | :x:                  | :x:                  | :x:                    |
 | Custom processor            | :x:                                  | :x:                  | :x:                  | :heavy_check_mark:   | :heavy_check_mark:     |
 | Slack                       | :x:                                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
 | Trello                      | :x:                                  | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:   | :heavy_check_mark:     |
@@ -230,6 +232,7 @@ The cost is for usage of 10 content manager users and 200 000 active users.
 | Webhooks                                   | :x:                                  | :x:                        | :x:                    | :heavy_check_mark: | :heavy_check_mark:     | :heavy_check_mark:     |
 | File formats                               | 1                                    | 3                          | 5                      | 15                 | unlimited              | unlimited              |
 | Custom file formats                        | :x:                                  | :x:                        | :x:                    | 1                  | :heavy_check_mark:     | :heavy_check_mark:     |
+| Open API Specification                     | :heavy_check_mark:                   | :x:                        | :x:                    | :x:                | :x:                    | :x:                    |
 | **Support**                                |                                      |                            |                        |                    |                        |                        |
 | Support                                    | [via Sponsor Program][1]             | Knowledge Base / Community | Knowledge Base / Email | Email / Chat       | Email / Chat           | Email / Chat           |
 | Premium support                            | [via Sponsor Program][1]             | :x:                        | $300/month             | $300/month         | $300/month             | :heavy_check_mark:     |
@@ -267,6 +270,7 @@ The cost is for usage of 10 content manager users and 200 000 active users.
 | Automated Project Creation             | :x:                      | :x:                  | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
 | Continuous Job & Project               | :x:                      | :x:                  | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
 | COTI Project Creation                  | :x:                      | :x:                  | :x:                   | :heavy_check_mark:    | :heavy_check_mark:   |
+| Open API Specification                 | :heavy_check_mark:       | :x:                  | :x:                   | :x:                   | :x:                  |
 | **CAT features**                       |                          |                      |                       |                       |                      |
 | Translation Memory                     | :x:                      | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
 | Term Base                              | :x:                      | :heavy_check_mark:   | :heavy_check_mark:    | :heavy_check_mark:    | :heavy_check_mark:   |
@@ -341,6 +345,7 @@ The cost is for usage of 10 content manager users and 200 000 active users.
 | Projects                                                  | unlimited                | unlimited          | unlimited          | unlimited          | unlimited          |
 | Marketplace                                               | :x:                      | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | Collaborative workflows                                   | :x:                      | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Open API Specification                                    | :heavy_check_mark:       | :x:                | :x:                | :x:                | :x:                |
 | **Unite**                                                 |                          |                    |                    |                    |                    |
 | Priority customer support                                 | [via Sponsor Program][1] | :x:                | :x:                | :heavy_check_mark: | :heavy_check_mark: |
 | Customer success onboarding session                       | [via Sponsor Program][1] | :x:                | :x:                | :heavy_check_mark: | :heavy_check_mark: |
@@ -376,6 +381,7 @@ The cost is for usage of 10 content manager users and 200 000 active users.
 | CLI                       | :x:                                       | :heavy_check_mark:                |
 | Webhook                   | :x:                                       | :heavy_check_mark:                |
 | Tags                      | :heavy_check_mark:                        | :heavy_check_mark:                |
+| Open API Specification    | :heavy_check_mark:                        | :x:                               |
 | **Support**               |                                           |                                   |
 | Support                   | [via Sponsor Program][1]                  | Email                             |
 
