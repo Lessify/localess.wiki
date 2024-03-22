@@ -89,9 +89,9 @@ flowchart LR
     serverApp["Server App<br/>(NodeJS, Java/Kotlin, <br/>Python, Rust, Go)"]
   end
   adminUI -->|Manage Data| Firebase
-  mobileApp -->|Access Data| cdn
-  webApp -->|Access Data| cdn
-  serverApp -->|Access Data| cdn
+  mobileApp -->|Access Data via API| cdn
+  webApp -->|Access Data via API| cdn
+  serverApp -->|Access Data via API| cdn
 ```
 
 
