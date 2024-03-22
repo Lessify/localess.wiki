@@ -67,8 +67,6 @@ Thank you for considering sponsoring us on GitHub!
 ## How it works
 **Localess** is using Firebase products to run the application.
 
-![System Design](https://github.com/Lessify/localess/wiki/img/system-design.png)
-
 ```mermaid
 flowchart LR
   adminUI["Localess Admin UI<br/>(Browser)"]
