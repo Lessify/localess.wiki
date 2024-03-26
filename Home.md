@@ -1,7 +1,3 @@
-<link
-  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-  rel="stylesheet"
-/>
 # Welcome to the Localess wiki!
 
 <h1 align="center">
@@ -75,7 +71,7 @@ Thank you for considering sponsoring us on GitHub!
 flowchart LR
   subgraph Google Cloud Platform
     direction LR
-    cdn["fa:fa-server Content Delivery Network (CDN) <br/> Cache Requests"]
+    cdn["Content Delivery Network (CDN) <br/> Cache Requests"]
     subgraph Firebase
       direction LR
       auth["Authentication"]
@@ -87,10 +83,10 @@ flowchart LR
     cdn -->|API| Firebase
   end
   subgraph Global Internet
-    adminUI["fa:fa-chrome Localess Admin UI<br/>(Browser)"]
-    mobileApp["fa:fa-mobile Mobile App<br/>(iOS, Android)"]
-    webApp["fa:fa-chrome Web App<br/>(Browser)"]
-    serverApp["fa:fa-server Server App<br/>(NodeJS, Java/Kotlin, <br/>Python, Rust, Go)"]
+    adminUI["Localess Admin UI<br/>(Browser)"]
+    mobileApp["Mobile App<br/>(iOS, Android)"]
+    webApp["Web App<br/>(Browser)"]
+    serverApp["Server App<br/>(NodeJS, Java/Kotlin, <br/>Python, Rust, Go)"]
   end
   adminUI -->|Manage Data| Firebase
   mobileApp -->|Access Data via API| cdn
