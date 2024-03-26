@@ -84,7 +84,7 @@ flowchart LR
   end
   subgraph Global Internet
     adminUI["Localess Admin UI<br/>(Browser)"]
-    mobileApp["Mobile App<br/>(iOS, Android)"]
+    mobileApp["fa:fa-mobile Mobile App<br/>(iOS, Android)"]
     webApp["Web App<br/>(Browser)"]
     serverApp["Server App<br/>(NodeJS, Java/Kotlin, <br/>Python, Rust, Go)"]
   end
