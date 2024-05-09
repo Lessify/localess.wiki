@@ -1,16 +1,11 @@
 # Welcome to the Localess wiki!
 
-<h1 align="center">
 <br/>
-  <img width="200" src="img/logo.png" alt="Localess"/>
-  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="img/logo-white.svg">
-   <img src="img/logo-black.svg" alt="logo">
-  </picture>
-  <br/>
-  Localess
+<picture>
+ <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lessify/localess/wiki/img/logo-white.svg">
+ <img src="https://github.com/Lessify/localess/wiki/img/logo-black.svg" alt="logo">
+</picture>
 <br/>
-</h1>
 
 ![GitHub](https://img.shields.io/github/license/Lessify/localess?style=for-the-badge)
 ![GitHub Sponsors](https://img.shields.io/github/sponsors/Lessify?style=for-the-badge)
