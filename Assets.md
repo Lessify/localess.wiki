@@ -1,5 +1,7 @@
 The asset list all files uploaded and can be used in Content creation.
 
+![Localess Asset](https://github.com/Lessify/localess/wiki/img/asset-animation.webp)
+
 ## Main Screen
 In the side menu select **Assets**. For the first time you will land on empty page where you can start adding your assets.
 

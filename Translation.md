@@ -5,6 +5,8 @@ Every modern global application should be present on multiple markets and cover 
 With the **Localess** Translation Management Tool you can manage all yours translations in one place.
 It is great for collaboration in your team, and even with teams across borders.
 
+![Localess Translation](https://github.com/Lessify/localess/wiki/img/translation-animation.webp)
+
 ## Main Screen
 
 In the side menu select **Translations**. For the first time you will land on empty page where you can start adding your translation.

@@ -1,5 +1,7 @@
 Every content starts with a document, a content document takes shape of a [Shema](Schema) of type **ROOT**.
 
+![Localess Content](https://github.com/Lessify/localess/wiki/img/content-animation.webp)
+
 ## Main Screen
 In the side menu select **Content**. For the first time you will land on empty page where you can start adding your content.
 

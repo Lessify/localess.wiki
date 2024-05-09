@@ -1,5 +1,7 @@
 The schema outlines the document types that editors are allowed to create within Content.
 
+![Localess Schema](https://github.com/Lessify/localess/wiki/img/schema-animation.webp)
+
 ## Main Screen
 In the side menu select **Schema**. For the first time you will land on empty page where you can start adding your schema.
 
