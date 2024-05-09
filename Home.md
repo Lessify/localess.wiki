@@ -36,12 +36,6 @@ Whether you're a developer looking to expand your app's reach or a business owne
 ## Content
 ![Localess Content](https://github.com/Lessify/localess/wiki/img/content-animation.webp)
 
-## Asset
-![Localess Asset](https://github.com/Lessify/localess/wiki/img/asset-animation.webp)
-
-## Schema
-![Localess Schema](https://github.com/Lessify/localess/wiki/img/schema-animation.webp)
-
 ## Supporting Localess & Lessify Project
 
 **Lessify** is an innovative software company focused on open-source technology and simplifying software for users.
