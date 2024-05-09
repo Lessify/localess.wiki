@@ -1,10 +1,12 @@
 # Welcome to the Localess wiki!
 
 <br/>
+<br/>
 <picture>
  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Lessify/localess/wiki/img/logo-white.svg">
  <img src="https://github.com/Lessify/localess/wiki/img/logo-black.svg" alt="logo">
 </picture>
+<br/>
 <br/>
 
 ![GitHub](https://img.shields.io/github/license/Lessify/localess?style=for-the-badge)
