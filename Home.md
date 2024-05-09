@@ -3,6 +3,10 @@
 <h1 align="center">
 <br/>
   <img width="200" src="img/logo.png" alt="Localess"/>
+  <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="img/logo-white.svg">
+   <img src="img/logo-black.svg" alt="logo">
+  </picture>
   <br/>
   Localess
 <br/>
