@@ -9,6 +9,8 @@
 <br/>
 <br/>
 
+----
+
 ![GitHub](https://img.shields.io/github/license/Lessify/localess?style=for-the-badge)
 ![GitHub Sponsors](https://img.shields.io/github/sponsors/Lessify?style=for-the-badge)
 ![GitHub Repo stars](https://img.shields.io/github/stars/Lessify/Localess?style=for-the-badge)
